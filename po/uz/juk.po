@@ -2,73 +2,70 @@
 # Copyright (C) 2004, 2006 Free Software Foundation, Inc.
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2004, 2006.
 #
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: juk\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2006-03-05 01:36+0100\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.10.2\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Mashrab Quvatov"
+msgstr "Mashrab Quvatov, Mirzobek Idiyev"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "kmashrab@uni-bremen.de"
+msgstr "kmashrab@uni-bremen.de, idiyevmh@gmail.com"
 
 #: advancedsearchdialog.cpp:48
-#, fuzzy, kde-format
-#| msgid "Create New Playlist"
+#, kde-format
 msgctxt "@title:window"
 msgid "Create Search Playlist"
-msgstr "Yangi qoʻshiq roʻyxatini yaratish"
+msgstr "Qidiriş pleylistini yaratiş"
 
 #: advancedsearchdialog.cpp:57
-#, fuzzy, kde-format
-#| msgid "Playlist name:"
+#, kde-format
 msgctxt "@label"
 msgid "Playlist name:"
-msgstr "Qoʻshiq roʻyxatining nomi:"
+msgstr "Pleylist nomi:"
 
 #: advancedsearchdialog.cpp:61
 #, kde-format
 msgctxt "@title:group"
 msgid "Search Criteria"
-msgstr ""
+msgstr "Qidiriş mezonlari"
 
 #: advancedsearchdialog.cpp:66
 #, kde-format
 msgctxt "@option:radio"
 msgid "Match any of the following"
-msgstr ""
+msgstr "Quyidagilardan birortasiga mos kelsin"
 
 #: advancedsearchdialog.cpp:67
 #, kde-format
 msgctxt "@option:radio"
 msgid "Match all of the following"
-msgstr ""
+msgstr "Quyidagilarning barçasiga mos kelsin"
 
 #: advancedsearchdialog.cpp:91
-#, fuzzy, kde-format
-#| msgid "More"
+#, kde-format
 msgctxt "@action:button, additional search options"
 msgid "More"
-msgstr "Koʻproq"
+msgstr "Köproq"
 
 #: advancedsearchdialog.cpp:96
-#, fuzzy, kde-format
-#| msgid "Fewer"
+#, kde-format
 msgctxt "@action:button"
 msgid "Fewer"
 msgstr "Kamroq"
@@ -79,11 +76,13 @@ msgid ""
 "The music data cache has been corrupted. JuK needs to rescan it now. This "
 "may take some time."
 msgstr ""
+"Musiqa maʼlumotlari keşi buzilgan. JuK uni hozir qayta skanerlaşi kerak. Bu "
+"biroz vaqt olişi mumkin."
 
 #: collectionlist.cpp:148
 #, kde-format
 msgid "Collection List"
-msgstr "Musiqa toʻplami"
+msgstr "Töplam röyxati"
 
 #: collectionlist.cpp:289
 #, kde-format
@@ -94,47 +93,54 @@ msgid ""
 "Note, however, that if the directory that these files are in is in your "
 "“scan on startup” list, they will be readded on startup."
 msgstr ""
+"Elementni töplamdan olib taşlaş uni barça pleylistlaringizdan ham olib "
+"taşlaydi. Davom etişga işonçingiz komilmi?\n"
+"\n"
+"Ammo şuni yodda tutingki, agar uşbu fayllar joylaşgan jild “işga tuşganda "
+"skanerlaş” röyxatida bölsa, ular işga tuşganda yana qöşiladi."
 
 #: collectionlist.cpp:343
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:button"
 msgid "Show Playing"
-msgstr "Oʻynashni toʻxtatish"
+msgstr "Ijro etilayotganini körsatiş"
 
 #: deletedialog.cpp:65
 #, kde-format
 msgid "<b>1</b> file selected."
 msgid_plural "<b>%1</b> files selected."
-msgstr[0] ""
+msgstr[0] "<b>1</b> ta fayl tanlandi."
+msgstr[1] "<b>%1</b> ta fayl tanlandi."
 
 #: deletedialog.cpp:78
 #, kde-format
 msgid ""
 "<qt>These items will be <b>permanently deleted</b> from your hard disk.</qt>"
 msgstr ""
+"<qt>Uşbu elementlar qattiq diskingizdan <b>butunlay öçiriladi</b>.</qt>"
 
 #: deletedialog.cpp:84
 #, kde-format
 msgid "<qt>These items will be moved to the Trash Bin.</qt>"
-msgstr ""
+msgstr "<qt>Uşbu elementlar Çiqindi qutisiga ötkaziladi.</qt>"
 
 #: deletedialog.cpp:96
 #, kde-format
 msgctxt "@action:button"
 msgid "&Send to Trash"
-msgstr ""
+msgstr "Çiqindi &qutisiga yuboriş"
 
 #: deletedialog.cpp:100
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@title:window"
 msgid "Delete Selected Files"
-msgstr "Koʻrsatilgan fayllarni oʻchirib boʻlmadi."
+msgstr "Tanlangan fayllarni öçiriş"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1)
 #: deletedialogbase.ui:88
-#, fuzzy, kde-format
+#, kde-format
 msgid "Are you sure that you want to remove these items?"
-msgstr "Ushbu bandlarni olib tashlashni istaysizmi?"
+msgstr "Uşbu elementlarni olib taşlaşga işonçingiz komilmi?"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, ddShouldDelete)
 #: deletedialogbase.ui:138
@@ -143,6 +149,8 @@ msgid ""
 "If checked, files will be permanently removed instead of being placed in the "
 "Trash Bin"
 msgstr ""
+"Agar belgilansa, fayllar Çiqindi qutisiga joylaştiriliş örniga butunlay olib "
+"taşlanadi"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, ddShouldDelete)
 #: deletedialogbase.ui:143
@@ -154,58 +162,62 @@ msgid ""
 "<p><em>Use this option with caution</em>: Most filesystems are unable to "
 "reliably undelete deleted files.</p></qt>"
 msgstr ""
+"<qt><p>Agar uşbu katakça belgilansa, fayllar Çiqindi qutisiga joylaştiriliş "
+"örniga <b>butunlay olib taşlanadi</b>.</p>\n"
+"\n"
+"<p><em>Bu parametrdan ehtiyotkorlik bilan foydalaning</em>: Aksariyat fayl "
+"tizimlari öçirilgan fayllarni işonçli tarzda qayta tiklay olmaydi.</p></qt>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, ddShouldDelete)
 #: deletedialogbase.ui:146
 #, kde-format
 msgid "&Delete files instead of moving them to the trash"
-msgstr ""
+msgstr "Fayllarni çiqindi qutisiga ötkaziş örniga ö&çiriş"
 
 #: directorylist.cpp:55
-#, fuzzy, kde-format
-#| msgid "Folder List"
+#, kde-format
 msgctxt "@title:window"
 msgid "Folder List"
-msgstr "Jild roʻyxati"
+msgstr "Jildlar röyxati"
 
 #. i18n: ectx: property (text), widget (QLabel, informationLabel)
 #: directorylistbase.ui:19
 #, kde-format
 msgid "Please choose the folders where you keep your music:"
-msgstr ""
+msgstr "Musiqangizni saqlaydigan jildlarni tanlang:"
 
 #. i18n: ectx: property (toolTip), widget (QListView, directoryListView)
 #. i18n: ectx: property (toolTip), widget (QListView, excludeDirectoryListView)
 #: directorylistbase.ui:34 directorylistbase.ui:117
 #, kde-format
 msgid "These folders will be scanned on startup for new files."
-msgstr "Dastur ishga tushganida quyidagi jildlarda yangi fayllar qidiriladi."
+msgstr "Uşbu jildlar işga tuşganda yangi fayllar uçun skanerlanadi."
 
 #. i18n: ectx: property (text), widget (QPushButton, addDirectoryButton)
 #. i18n: ectx: property (text), widget (QPushButton, addExcludeDirectoryButton)
 #: directorylistbase.ui:64 directorylistbase.ui:147
 #, kde-format
 msgid "Add Folder..."
-msgstr "Jildni qoʻshish"
+msgstr "Jild qöşiş..."
 
 #. i18n: ectx: property (text), widget (QPushButton, removeDirectoryButton)
 #. i18n: ectx: property (text), widget (QPushButton, removeExcludeDirectoryButton)
 #: directorylistbase.ui:71 directorylistbase.ui:154
 #, kde-format
 msgid "Remove Folder"
-msgstr "Jildni olib tashlash"
+msgstr "Jildni olib taşlaş"
 
 #. i18n: ectx: property (text), widget (QLabel, ExcludeInformationLabel)
 #: directorylistbase.ui:102
 #, kde-format
 msgid "Please choose the folders that should be excluded from music search:"
-msgstr ""
+msgstr "Musiqa qidirişdan istisno qilinişi kerak bölgan jildlarni tanlang:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, importPlaylistsCheckBox)
 #: directorylistbase.ui:183
 #, kde-format
 msgid "Import playlists"
-msgstr "Qoʻshiq roʻyxatlarini import qilish"
+msgstr "Pleylistlarni import qiliş"
 
 #: exampleoptions.cpp:65 main.cpp:38 playermanager.cpp:381 playlist.cpp:1295
 #: systemtray.cpp:502 systemtray.cpp:513
@@ -224,39 +236,38 @@ msgstr "Misol"
 #: exampleoptionsbase.ui:37
 #, kde-format
 msgid "Example Tag Selection"
-msgstr ""
+msgstr "Namuna teg tanlaş"
 
 #. i18n: ectx: property (text), widget (QRadioButton, m_fileTagsButton)
 #: exampleoptionsbase.ui:58
 #, kde-format
 msgid "Get example tags from this file:"
-msgstr ""
+msgstr "Namuna teglarni uşbu fayldan oliş:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, m_manualTagsButton)
 #: exampleoptionsbase.ui:81
 #, kde-format
 msgid "Enter example tags manually:"
-msgstr ""
+msgstr "Namuna teglarni qölda kiritiş:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, m_manualGroup)
 #: exampleoptionsbase.ui:91
-#, fuzzy, kde-format
-#| msgid "Example"
+#, kde-format
 msgid "Example Tags"
-msgstr "Misol"
+msgstr "Namuna teglar"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1)
 #: exampleoptionsbase.ui:135
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "song title"
 msgid "Title:"
-msgstr "Vaqt"
+msgstr "Sarlavha:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel2)
 #: exampleoptionsbase.ui:145
 #, kde-format
 msgid "Artist:"
-msgstr "Sanʼatkor:"
+msgstr "Ijroçi:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel3)
 #: exampleoptionsbase.ui:155
@@ -272,9 +283,9 @@ msgstr "Janr:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel5)
 #: exampleoptionsbase.ui:175
-#, fuzzy, kde-format
+#, kde-format
 msgid "Track number:"
-msgstr "Qoʻshiqning nomi"
+msgstr "Trek raqami:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel6)
 #: exampleoptionsbase.ui:185
@@ -284,16 +295,16 @@ msgstr "Yil:"
 
 #. i18n: ectx: property (text), widget (KLineEdit, m_exampleTitle)
 #: exampleoptionsbase.ui:214
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "example song title"
 msgid "Title"
-msgstr "Vaqt"
+msgstr "Sarlavha"
 
 #. i18n: ectx: property (text), widget (KLineEdit, m_exampleArtist)
 #: exampleoptionsbase.ui:221 tagrenameroptions.cpp:104
 #, kde-format
 msgid "Artist"
-msgstr "Sanʼatkor"
+msgstr "Ijroçi"
 
 #. i18n: ectx: property (text), widget (KLineEdit, m_exampleAlbum)
 #: exampleoptionsbase.ui:228 tagrenameroptions.cpp:108
@@ -311,7 +322,7 @@ msgstr "Janr"
 #, kde-format
 msgctxt "@title:window, warning about mass file rename"
 msgid "Warning"
-msgstr ""
+msgstr "Ogohlantiriş"
 
 #: filerenamer.cpp:98
 #, kde-format
@@ -319,8 +330,8 @@ msgid ""
 "You are about to rename the following files. Are you sure you want to "
 "continue?"
 msgstr ""
-"Quyidagi fayllarning nomini oʻzgartirish arafasidasiz. Davom etishga "
-"ishonchingiz komilmi?"
+"Siz quyidagi fayllarning nomini özgartirmoqçisiz. Davom etişga işonçingiz "
+"komilmi?"
 
 #: filerenamer.cpp:105
 #, kde-format
@@ -330,70 +341,70 @@ msgstr "Asl nomi"
 #: filerenamer.cpp:106
 #, kde-format
 msgid "New Name"
-msgstr "Yangi nomi"
+msgstr "Yangi nom"
 
 #: filerenamer.cpp:127
 #, kde-format
 msgid "No Change"
-msgstr ""
+msgstr "Özgarişsiz"
 
 #: filerenamer.cpp:409
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:button, remove music genre from file renamer"
 msgid "Remove"
-msgstr "&Olib tashlash"
+msgstr "Olib taşlaş"
 
 #: filerenamer.cpp:412
 #, kde-format
 msgctxt "@action:button, file renamer genre options"
 msgid "Options"
-msgstr ""
+msgstr "Parametrlar"
 
 #: filerenamer.cpp:524
 #, kde-format
 msgctxt "@option:check"
 msgid "Insert folder separator"
-msgstr ""
+msgstr "Jild ajratuvçisini qöyiş"
 
 #: filerenamer.cpp:595
 #, kde-format
 msgid "No file selected, or selected file has no tags."
-msgstr ""
+msgstr "Heç qanday fayl tanlanmagan yoki tanlangan faylda teglar yöq."
 
 #: filerenamer.cpp:826
 #, kde-format
 msgctxt "@action:button"
 msgid "Hide Renamer Test Dialog"
-msgstr ""
+msgstr "Nom özgartiruvçi sinov oynasini yaşiriş"
 
 #: filerenamer.cpp:831
 #, kde-format
 msgctxt "@action:button"
 msgid "Show Renamer Test Dialog"
-msgstr ""
+msgstr "Nom özgartiruvçi sinov oynasini körsatiş"
 
 #: filerenamer.cpp:911
 #, kde-format
 msgctxt "Rename %1 file to %2"
 msgid "%1 to %2"
-msgstr ""
+msgstr "%1 dan %2 gaça"
 
 #: filerenamer.cpp:916
 #, kde-format
 msgid "The following rename operations failed:\n"
-msgstr ""
+msgstr "Quyidagi nom özgartiriş amallari amalga oşmadi:\n"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, FileRenamerBase)
 #: filerenamerbase.ui:20
 #, kde-format
 msgid "File Renamer Configuration"
-msgstr ""
+msgstr "Fayl nomini özgartiruvçi sozlamalari"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1_6)
 #: filerenamerbase.ui:65
-#, fuzzy, kde-format
+#, kde-format
 msgid "Music folder:"
-msgstr "Jildlar"
+msgstr "Musiqalar jildi:"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, m_category)
 #: filerenamerbase.ui:90
@@ -405,7 +416,7 @@ msgstr "Albom tegi"
 #: filerenamerbase.ui:95
 #, kde-format
 msgid "Artist Tag"
-msgstr "Sanʼatkor tegi"
+msgstr "Ijroçi tegi"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, m_category)
 #: filerenamerbase.ui:100
@@ -415,15 +426,15 @@ msgstr "Janr tegi"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, m_category)
 #: filerenamerbase.ui:105
-#, fuzzy, kde-format
+#, kde-format
 msgid "Title Tag"
-msgstr "Vaqt"
+msgstr "Sarlavha tegi"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, m_category)
 #: filerenamerbase.ui:110
-#, fuzzy, kde-format
+#, kde-format
 msgid "Track Tag"
-msgstr "Qoʻshiqning nomi"
+msgstr "Trek tegi"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, m_category)
 #: filerenamerbase.ui:115
@@ -435,49 +446,49 @@ msgstr "Yil tegi"
 #: filerenamerbase.ui:123
 #, kde-format
 msgid "Insert Category"
-msgstr ""
+msgstr "Toifa qöyiş"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1)
 #: filerenamerbase.ui:135
 #, kde-format
 msgid "&Add category:"
-msgstr ""
+msgstr "Toifa &qöşiş:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1_7)
 #: filerenamerbase.ui:145
 #, kde-format
 msgid "Separator:"
-msgstr ""
+msgstr "Ajratuvçi:"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_showExample)
 #: filerenamerbase.ui:257
 #, kde-format
 msgid "Show Renamer Test Dialog"
-msgstr ""
+msgstr "Nom özgartiruvçi sinov oynasini körsatiş"
 
 #: filerenamerconfigdlg.cpp:29
 #, kde-format
 msgctxt "@title:window"
 msgid "File Renamer Options"
-msgstr ""
+msgstr "Fayl nomini özgartiruvçi parametrlari"
 
 #: filerenameroptions.cpp:38
 #, kde-format
 msgctxt "@title:window, %1 will be a music tag category like Artist or Album"
 msgid "%1 Options"
-msgstr ""
+msgstr "%1 parametrlari"
 
 #: filerenameroptions.cpp:39
 #, kde-format
 msgctxt "@title:group, %1 is a tag"
 msgid "%1 Format"
-msgstr ""
+msgstr "%1 formati"
 
 #: filerenameroptions.cpp:40
 #, kde-format
 msgctxt "@title:group"
 msgid "When the Track’s %1 is Empty"
-msgstr ""
+msgstr "Trekning %1 tegi böş bölganda"
 
 #: filerenameroptions.cpp:41
 #, kde-format
@@ -486,50 +497,51 @@ msgid ""
 "you have in your track’s %1 tag, plus any additional text that you specify "
 "below."
 msgstr ""
+"Fayl nomini özgartiruvçidan foydalanganda fayllaringiz trekning %1 tegidagi "
+"qiymatlarga hamda quyida körsatilgan qöşimça matnga qarab qayta nomlanadi."
 
 #: filerenameroptions.cpp:114
-#, fuzzy, kde-format
-#| msgid "&File name:"
+#, kde-format
 msgctxt "@title:window"
 msgid "File Renamer"
-msgstr "&Faylning nomi:"
+msgstr "Fayl nomini özgartiruvçi"
 
 #. i18n: ectx: property (text), widget (QLabel, m_substitution)
 #: filerenameroptionsbase.ui:115
 #, kde-format
 msgid "Substitution Example"
-msgstr ""
+msgstr "Almaştiriş namunasi"
 
 #. i18n: ectx: property (text), widget (QRadioButton, m_includeEmptyButton)
 #: filerenameroptionsbase.ui:137
 #, kde-format
 msgid "Include in the &filename anyways"
-msgstr ""
+msgstr "Baribir &fayl nomiga qöşiş"
 
 #. i18n: ectx: property (text), widget (QRadioButton, m_ignoreTagButton)
 #: filerenameroptionsbase.ui:144
 #, kde-format
 msgid "&Ignore this tag when renaming the file"
-msgstr ""
+msgstr "Fayl nomini özgartirişda uşbu tegni &eʼtiborsiz qoldiriş"
 
 #. i18n: ectx: property (text), widget (QRadioButton, m_useValueButton)
 #: filerenameroptionsbase.ui:162
 #, kde-format
 msgid "Use &this value:"
-msgstr ""
+msgstr "&Uşbu qiymatdan foydalaniş:"
 
 #. i18n: ectx: property (text), widget (KLineEdit, m_emptyTagValue)
 #: filerenameroptionsbase.ui:172
 #, kde-format
 msgctxt "value to use in replacement when source tag empty"
 msgid "Empty"
-msgstr ""
+msgstr "Böş"
 
 #. i18n: ectx: property (title), widget (QGroupBox, m_trackGroup)
 #: filerenameroptionsbase.ui:184
-#, fuzzy, kde-format
+#, kde-format
 msgid "Track numbering"
-msgstr "Qoʻshiqning nomi"
+msgstr "Trekni raqamlaş"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel10)
 #: filerenameroptionsbase.ui:196
@@ -538,36 +550,39 @@ msgid ""
 "JuK can force the track used in a file name to have a minimum number of "
 "digits. You may want to do this for better sorting in file managers."
 msgstr ""
+"JuK fayl nomida işlatiladigan trek raqamining minimal raqamlar soniga ega "
+"bölişini taʼminlaydi. Fayl menejerlarida yaxşiroq saralaş uçun bundan "
+"foydalanişingiz mumkin."
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel5)
 #: filerenameroptionsbase.ui:228
 #, kde-format
 msgid "Minimum number of digits:"
-msgstr ""
+msgstr "Minimal raqamlar soni:"
 
 #. i18n: ectx: property (text), widget (QLabel, m_doubleDigitExample)
 #: filerenameroptionsbase.ui:266
 #, kde-format
 msgid "014"
-msgstr ""
+msgstr "014"
 
 #. i18n: ectx: property (text), widget (QLabel, m_singleDigitExample)
 #: filerenameroptionsbase.ui:284
 #, kde-format
 msgid "003"
-msgstr ""
+msgstr "003"
 
 #. i18n: ectx: property (text), widget (QLabel, m_singleDigit)
 #: filerenameroptionsbase.ui:291
 #, kde-format
 msgid "3 ->"
-msgstr ""
+msgstr "3 ->"
 
 #. i18n: ectx: property (text), widget (QLabel, m_doubleDigit)
 #: filerenameroptionsbase.ui:301
 #, kde-format
 msgid "14 ->"
-msgstr ""
+msgstr "14 ->"
 
 #: historyplaylist.cpp:42
 #, kde-format
@@ -575,185 +590,172 @@ msgid "Time"
 msgstr "Vaqt"
 
 #: juk.cpp:239 systemtray.cpp:184
-#, fuzzy, kde-format
-#| msgid "&Random Play"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "&Random Play"
-msgstr "&Tasodifiy oʻynash"
+msgstr "&Tasodifiy ijro"
 
 #: juk.cpp:246
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "&Disable Random Play"
-msgstr "&Tasodifiy oʻynash"
+msgstr "Tasodifiy ijroni ö&çiriş"
 
 #: juk.cpp:252
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Use &Random Play"
-msgstr "&Tasodifiy oʻynash"
+msgstr "&Tasodifiy ijrodan foydalaniş"
 
 #: juk.cpp:258
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Use &Album Random Play"
-msgstr "&Tasodifiy oʻynash"
+msgstr "&Albom böyiça tasodifiy ijrodan foydalaniş"
 
 #: juk.cpp:266
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Remove From Playlist"
-msgstr "Yangi qoʻshiq roʻyxatini yaratish"
+msgstr "Pleylistdan olib taşlaş"
 
 #: juk.cpp:270
-#, fuzzy, kde-format
-#| msgid "&Play"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "&Play"
-msgstr "Oʻy&nash"
+msgstr "&Ijro etiş"
 
 #: juk.cpp:275
-#, fuzzy, kde-format
-#| msgid "P&ause"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "P&ause"
-msgstr "&Vaqtincha toʻxtatish"
+msgstr "&Pauza"
 
 #: juk.cpp:280
-#, fuzzy, kde-format
-#| msgid "&Stop"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "&Stop"
-msgstr "&Toʻxtatish"
+msgstr "&Töxtatiş"
 
 #: juk.cpp:283
 #, kde-format
 msgctxt "@action:inmenu, previous track"
 msgid "Previous"
-msgstr ""
+msgstr "Oldingi"
 
 #: juk.cpp:290
 #, kde-format
 msgctxt "@action:inmenu, next track"
 msgid "&Next"
-msgstr ""
+msgstr "&Keyingi"
 
 #: juk.cpp:294
-#, fuzzy, kde-format
-#| msgid "Playlist"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "&Loop Playlist"
-msgstr "Qoʻshiq roʻyxati"
+msgstr "Pleylistni &takrorlaş"
 
 #: juk.cpp:298
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Resize Playlist Columns Manually"
-msgstr ""
+msgstr "Pleylist ustunlari ölçamini &qölda özgartiriş"
 
 #: juk.cpp:303
 #, kde-format
 msgctxt "@action:inmenu, silence playback"
 msgid "Mute"
-msgstr ""
+msgstr "Ovozni öçiriş"
 
 #: juk.cpp:307
-#, fuzzy, kde-format
-#| msgid "Volume Up"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Volume Up"
-msgstr "Tovush balan"
+msgstr "Tovuşni kötariş"
 
 #: juk.cpp:311
-#, fuzzy, kde-format
-#| msgid "Volume Down"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Volume Down"
-msgstr "Tovush past"
+msgstr "Tovuşni pasaytiriş"
 
 #: juk.cpp:315
-#, fuzzy, kde-format
-#| msgid "Play / Pause"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Play / Pause"
-msgstr "Oʻynash/Vaqtincha toʻxtatish"
+msgstr "Ijro / Pauza"
 
 #: juk.cpp:319
-#, fuzzy, kde-format
-#| msgid "Seek Forward"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Seek Forward"
-msgstr "Oldinga qidirish"
+msgstr "Oldinga ötkaziş"
 
 #: juk.cpp:323
-#, fuzzy, kde-format
-#| msgid "Seek Back"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Seek Back"
-msgstr "Orqaga qidirish"
+msgstr "Orqaga ötkaziş"
 
 #: juk.cpp:327
-#, fuzzy, kde-format
-#| msgid "Show / Hide"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Show / Hide"
-msgstr "Koʻrsatish/Bekitish"
+msgstr "Körsatiş / Yaşiriş"
 
 #: juk.cpp:334
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Dock in System Tray"
-msgstr ""
+msgstr "Tizim &patnisiga joylaş"
 
 #: juk.cpp:338
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Stay in System Tray on Close"
-msgstr ""
+msgstr "Yopilganda tizim patnisida &qoliş"
 
 #: juk.cpp:341
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Popup &Track Announcement"
-msgstr ""
+msgstr "Qalqib çiquvçi &trek bildirişnomasi"
 
 #: juk.cpp:344
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Save &Play Queue on Exit"
-msgstr ""
+msgstr "Çiqişda &ijro navbatini saqlaş"
 
 #: juk.cpp:347
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Tag Guesser…"
-msgstr ""
+msgstr "&Teg taxminçisi…"
 
 #: juk.cpp:350
-#, fuzzy, kde-format
-#| msgid "&File name:"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "&File Renamer…"
-msgstr "&Faylning nomi:"
+msgstr "&Fayl nomini özgartiruvçi…"
 
 #: juk.cpp:353
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Configure Scrobbling…"
-msgstr ""
+msgstr "Skrobblingni &sozlaş…"
 
 #: juk.cpp:360
 #, kde-format
 msgctxt "@action:button"
 msgid "Track Position"
-msgstr ""
+msgstr "Trek joylaşuvi"
 
 #: juk.cpp:362
-#, fuzzy, kde-format
-#| msgid "Volume"
+#, kde-format
 msgctxt "@action:button"
 msgid "Volume"
-msgstr "Tovush"
+msgstr "Tovuş"
 
 #: juk.cpp:512
 #, kde-format
@@ -761,30 +763,32 @@ msgid ""
 "<qt>Closing the main window will keep JuK running in the system tray. Use "
 "Quit from the File menu to quit the application.</qt>"
 msgstr ""
+"<qt>Asosiy oynani yopiş JuK ni tizim patnisida işlaşda davom ettiradi. "
+"Ilovadan çiqiş uçun Fayl menyusidan Çiqiş ni tanlang.</qt>"
 
 #: juk.cpp:514
 #, kde-format
 msgctxt "@title:window"
 msgid "Dock in System Tray"
-msgstr ""
+msgstr "Tizim treyiga joylaştiriş"
 
 #: juktag.cpp:90
 #, kde-format
 msgctxt "a playing track, %1 is artist, %2 is song title"
 msgid "%1 — <i>%2</i>"
-msgstr ""
+msgstr "%1 — <i>%2</i>"
 
 #. i18n: ectx: Menu (file)
 #: jukui-rtl.rc:4 jukui.rc:6
-#, fuzzy, kde-format
+#, kde-format
 msgid "&File"
-msgstr "&Faylning nomi:"
+msgstr "&Fayl"
 
 #. i18n: ectx: Menu (view)
 #: jukui-rtl.rc:26 jukui.rc:28
-#, fuzzy, kde-format
+#, kde-format
 msgid "&View"
-msgstr "&Yangi"
+msgstr "&Köriniş"
 
 #. i18n: ectx: Menu (player)
 #: jukui-rtl.rc:39 jukui.rc:41
@@ -802,50 +806,46 @@ msgstr "&Tegger"
 #: jukui-rtl.rc:66 jukui.rc:68
 #, kde-format
 msgid "&Settings"
-msgstr ""
+msgstr "&Moslamalar"
 
 #. i18n: ectx: ToolBar (mainToolBar)
 #: jukui-rtl.rc:79 jukui.rc:81
-#, fuzzy, kde-format
+#, kde-format
 msgid "Main Toolbar"
-msgstr "Oʻynash paneli"
+msgstr "Asosiy asboblar paneli"
 
 #. i18n: ectx: ToolBar (playToolBar)
 #: jukui-rtl.rc:97 jukui.rc:99
 #, kde-format
 msgid "Play Toolbar"
-msgstr "Oʻynash paneli"
+msgstr "Ijro asboblar paneli"
 
 #: keydialog.cpp:102
-#, fuzzy, kde-format
-#| msgid "Configure Shortcuts"
+#, kde-format
 msgctxt "@title:window"
 msgid "Configure Shortcuts"
-msgstr "Tugmalar birikmasini moslash"
+msgstr "Tezkor tugmalarni sozlaş"
 
 #: keydialog.cpp:118
-#, fuzzy, kde-format
-#| msgid "Global Shortcuts"
+#, kde-format
 msgctxt "@title:group"
 msgid "Global Shortcuts"
-msgstr "Umumiy tugmalar birikmasi"
+msgstr "Global tezkor tugmalar"
 
 #: keydialog.cpp:124
 #, kde-format
 msgctxt "@option:radio"
 msgid "&No keys"
-msgstr ""
+msgstr "Tugmalar &yöq"
 
 #: keydialog.cpp:128
-#, fuzzy, kde-format
-#| msgid "&Standard keys"
+#, kde-format
 msgctxt "@option:radio"
 msgid "&Standard keys"
-msgstr "Andoza &tugmalar"
+msgstr "&Standart tugmalar"
 
 #: keydialog.cpp:132
-#, fuzzy, kde-format
-#| msgid "&Multimedia keys"
+#, kde-format
 msgctxt "@option:radio"
 msgid "&Multimedia keys"
 msgstr "&Multimedia tugmalari"
@@ -856,169 +856,176 @@ msgctxt "@info:whatsthis"
 msgid ""
 "Here you can select the keys used as global shortcuts to control the player"
 msgstr ""
+"Bu yerda pleyerni boşqariş uçun global tezkor tugmalar sifatida "
+"işlatiladigan tugmalarni tanlaşingiz mumkin"
 
 #: lyricswidget.cpp:51
-#, fuzzy, kde-format
-#| msgid "Show &History"
+#, kde-format
 msgid "Show &Lyrics"
-msgstr "Tarixni &koʻrsatish"
+msgstr "Qöşiq &matnini körsatiş"
 
 #: lyricswidget.cpp:78
 #, kde-format
 msgid "<i>No file playing.</i>"
-msgstr ""
+msgstr "<i>Heç qanday fayl ijro etilmayapti.</i>"
 
 #: lyricswidget.cpp:83
 #, kde-format
 msgid "<i>Loading...</i>"
-msgstr ""
+msgstr "<i>Yuklanmoqda...</i>"
 
 #: lyricswidget.cpp:88
 #, kde-format
 msgid ""
 "<i>Lyrics are currently unavailable for %1 (no available lyrics provider)</i>"
 msgstr ""
+"<i>%1 uçun qöşiq matni hozirda mavjud emas (qöşiq matni provayderi mavjud "
+"emas)</i>"
 
 #: lyricswidget.cpp:129 lyricswidget.cpp:158
 #, kde-format
 msgid "<span style='color:red'>Error while retrieving lyrics!</span>"
-msgstr ""
+msgstr "<span style='color:red'>Qöşiq matnini olişda xatolik!</span>"
 
 #: lyricswidget.cpp:174
-#, fuzzy, kde-format
+#, kde-format
 msgid "No lyrics available."
-msgstr "Jildni olib tashlash"
+msgstr "Qöşiq matni mavjud emas."
 
 #: lyricswidget.cpp:183
 #, kde-format
 msgid "<br /><br /><i>Lyrics provided by <a href='%1'>LyricWiki</a></i>"
 msgstr ""
+"<br /><br /><i>Qöşiq matni <a href='%1'>LyricWiki</a> tomonidan taqdim "
+"etilgan</i>"
 
 #: main.cpp:39
 #, kde-format
 msgid "Jukebox and music manager by the KDE community"
-msgstr ""
+msgstr "KDE hamjamiyatidan musiqa pleyeri va menejeri"
 
 #: main.cpp:40
 #, kde-format
 msgctxt "Use copyright sign, and en dash for the year range"
 msgid "© 2002–2025, Scott Wheeler, Michael Pyne, and others"
-msgstr ""
+msgstr "© 2002–2025, Scott Wheeler, Michael Pyne va boşqalar"
 
 #: main.cpp:44
 #, kde-format
 msgid "Scott Wheeler"
-msgstr ""
+msgstr "Scott Wheeler"
 
 #: main.cpp:44
 #, kde-format
 msgid "Author, chief dork and keeper of the funk"
-msgstr ""
+msgstr "Muallif, boş dasturçi va ğoya rahbari"
 
 #: main.cpp:45
 #, kde-format
 msgid "Michael Pyne"
-msgstr ""
+msgstr "Michael Pyne"
 
 #: main.cpp:45
 #, kde-format
 msgid "Assistant superhero, fixer of many things"
-msgstr ""
+msgstr "Yordamçi superqahramon, köp narsalarni tuzatuvçi"
 
 #: main.cpp:46
 #, kde-format
 msgid "Carl Schwan"
-msgstr ""
+msgstr "Carl Schwan"
 
 #: main.cpp:46
 #, kde-format
 msgid "Porting to KDE Frameworks 6 when no one else was around"
-msgstr ""
+msgstr "Heç kim bölmaganda KDE Frameworks 6 ga köçiriş"
 
 #: main.cpp:47
 #, kde-format
 msgid "Kacper Kasper"
-msgstr ""
+msgstr "Kacper Kasper"
 
 #: main.cpp:47
 #, kde-format
 msgid "Porting to KDE Frameworks 5 when no one else was around"
-msgstr ""
+msgstr "Heç kim bölmaganda KDE Frameworks 5 ga köçiriş"
 
 #: main.cpp:48
 #, kde-format
 msgid "Eike Hein"
-msgstr ""
+msgstr "Eike Hein"
 
 #: main.cpp:48
 #, kde-format
 msgid "MPRIS2 Interface implementation."
-msgstr ""
+msgstr "MPRIS2 interfeysini amalga oşiriş."
 
 #: main.cpp:49
 #, kde-format
 msgid "Martin Sandsmark"
-msgstr ""
+msgstr "Martin Sandsmark"
 
 #: main.cpp:49
 #, kde-format
 msgid "Last.fm scrobbling support, lyrics, prepping for KDE Frameworks 5."
 msgstr ""
+"Last.fm skrobblingini qöllab-quvvatlaş, qöşiq matnlari, KDE Frameworks 5 ga "
+"tayyorlaş."
 
 #: main.cpp:50
 #, kde-format
 msgid "Γιώργος Κυλάφας (Giorgos Kylafas)"
-msgstr ""
+msgstr "Γιώργος Κυλάφας (Giorgos Kylafas)"
 
 #: main.cpp:50
 #, kde-format
 msgid "Badly-needed tag editor bugfixes."
-msgstr ""
+msgstr "Juda zarur bölgan teg tahrirlovçi xatolarini tuzatiş."
 
 #: main.cpp:51
 #, kde-format
 msgid "Georg Grabler"
-msgstr ""
+msgstr "Georg Grabler"
 
 #: main.cpp:51
 #, kde-format
 msgid "More KDE Platform 4 porting efforts"
-msgstr ""
+msgstr "KDE Platform 4 ga köçiriş böyiça qöşimça işlar"
 
 #: main.cpp:52
 #, kde-format
 msgid "Laurent Montel"
-msgstr ""
+msgstr "Laurent Montel"
 
 #: main.cpp:52
 #, kde-format
 msgid "Porting to KDE Platform 4 when no one else was around"
-msgstr ""
+msgstr "Heç kim bölmaganda KDE Platform 4 ga köçiriş"
 
 #: main.cpp:53
 #, kde-format
 msgid "Nathan Toone"
-msgstr ""
+msgstr "Nathan Toone"
 
 #: main.cpp:53
 #, kde-format
 msgid "Album cover manager"
-msgstr ""
+msgstr "Albom muqovasi menejeri"
 
 #: main.cpp:54
 #, kde-format
 msgid "Matthias Kretz"
-msgstr ""
+msgstr "Matthias Kretz"
 
 #: main.cpp:54
 #, kde-format
 msgid "Friendly, neighborhood aRts guru"
-msgstr ""
+msgstr "Samimiy aRts mutaxassisi"
 
 #: main.cpp:55
 #, kde-format
 msgid "Daniel Molkentin"
-msgstr ""
+msgstr "Daniel Molkentin"
 
 #: main.cpp:55
 #, kde-format
@@ -1026,81 +1033,83 @@ msgid ""
 "System tray docking, \"inline\" tag editing,\n"
 "bug fixes, evangelism, moral support"
 msgstr ""
+"Tizim patnisiga joylaş, \"içki\" teg tahrirlaş,\n"
+"xatolarni tuzatiş, tarğibot, maʼnaviy qöllab-quvvatlaş"
 
 #: main.cpp:56
 #, kde-format
 msgid "Tim Jansen"
-msgstr ""
+msgstr "Tim Jansen"
 
 #: main.cpp:56
 #, kde-format
 msgid "GStreamer port"
-msgstr ""
+msgstr "GStreamer porti"
 
 #: main.cpp:57
 #, kde-format
 msgid "Stefan Asserhäll"
-msgstr ""
+msgstr "Stefan Asserhäll"
 
 #: main.cpp:57
 #, kde-format
 msgid "Global keybindings support"
-msgstr ""
+msgstr "Global tugmalar birikmasini qöllab-quvvatlaş"
 
 #: main.cpp:58
 #, kde-format
 msgid "Stephen Douglas"
-msgstr ""
+msgstr "Stephen Douglas"
 
 #: main.cpp:58
 #, kde-format
 msgid "Track announcement popups"
-msgstr ""
+msgstr "Qalqib çiquvçi trek bildirişnomalari"
 
 #: main.cpp:59
 #, kde-format
 msgid "Frerich Raabe"
-msgstr ""
+msgstr "Frerich Raabe"
 
 #: main.cpp:59
 #, kde-format
 msgid "Automagic track data guessing, bugfixes"
-msgstr ""
+msgstr "Trek maʼlumotlarini avtomatik taxmin qiliş, xatolarni tuzatiş"
 
 #: main.cpp:60
 #, kde-format
 msgid "Zack Rusin"
-msgstr ""
+msgstr "Zack Rusin"
 
 #: main.cpp:60
 #, kde-format
 msgid "More automagical things, now using MusicBrainz"
-msgstr ""
+msgstr "Yana köproq avtomatik imkoniyatlar, endi MusicBrainz yordamida"
 
 #: main.cpp:61
 #, kde-format
 msgid "Adam Treat"
-msgstr ""
+msgstr "Adam Treat"
 
 #: main.cpp:61
 #, kde-format
 msgid "Co-conspirator in MusicBrainz wizardry"
-msgstr ""
+msgstr "MusicBrainz sehrgarligidagi hamkor"
 
 #: main.cpp:62
 #, kde-format
 msgid "Maks Orlovich"
-msgstr ""
+msgstr "Maks Orlovich"
 
 #: main.cpp:62
 #, kde-format
 msgid "Making JuK friendlier to people with terabytes of music"
-msgstr ""
+msgstr "Terabaytlab musiqaga ega insonlar uçun JuK ni qulayroq qiliş"
 
 #: main.cpp:63
 #, kde-format
 msgid "Antonio Larrosa Jimenez"
-msgstr ""
+msgstr "Antonio Larrosa Jimenez"
 
 #: main.cpp:63
 #, kde-format
@@ -1110,27 +1119,27 @@ msgstr "DCOP interfeysi"
 #: main.cpp:64
 #, kde-format
 msgid "Allan Sandfeld Jensen"
-msgstr ""
+msgstr "Allan Sandfeld Jensen"
 
 #: main.cpp:64
 #, kde-format
 msgid "FLAC and MPC support"
-msgstr ""
+msgstr "FLAC va MPC qöllab-quvvatlaşi"
 
 #: main.cpp:65
 #, kde-format
 msgid "Pascal Klein"
-msgstr ""
+msgstr "Pascal Klein"
 
 #: main.cpp:65
 #, kde-format
 msgid "Gimper of splash screen"
-msgstr ""
+msgstr "Kiriş ekrani dizayneri"
 
 #: main.cpp:70
 #, kde-format
 msgid "File(s) to open"
-msgstr "Ochish uchun fayl(lar)"
+msgstr "Oçiladigan fayl(lar)"
 
 #: main.cpp:87
 #, kde-format
@@ -1138,42 +1147,42 @@ msgid ""
 "JuK running in docked mode\n"
 "Use context menu in system tray to restore."
 msgstr ""
+"JuK patnis rejimida işlamoqda\n"
+"Tiklaş uçun tizim patnisidagi kontekst menyusidan foydalaning."
 
 #: main.cpp:88
 #, kde-format
 msgid "JuK Docked"
-msgstr ""
+msgstr "JuK patnisda"
 
 #: mediafiles.cpp:134
 #, kde-format
 msgctxt "@title:window, open audio file"
 msgid "Open"
-msgstr ""
+msgstr "Oçiş"
 
 #: mediafiles.cpp:146
-#, fuzzy, kde-format
-#| msgid "Playlist"
+#, kde-format
 msgctxt "@title:window"
 msgid "Save Playlist %1"
-msgstr "Qoʻshiq roʻyxati"
+msgstr "%1 pleylistini saqlaş"
 
 #: mediafiles.cpp:148
-#, fuzzy, kde-format
-#| msgid "Playlists"
+#, kde-format
 msgctxt "For save dialog, %1 is always .m3u"
 msgid "Playlists (*%1)"
-msgstr "Qoʻshiq roʻyxatlari"
+msgstr "Pleylistlar (*%1)"
 
 #: nowplaying.cpp:320
-#, fuzzy, kde-format
+#, kde-format
 msgid "back to playlist"
-msgstr "Qoʻshiq roʻyxatlarini import qilish"
+msgstr "pleylistga qaytiş"
 
 #: playermanager.cpp:56
 #, kde-format
 msgctxt "%1 is the artist and %2 is the title of the currently playing track."
 msgid "%1 - %2 :: JuK"
-msgstr ""
+msgstr "%1 - %2 :: JuK"
 
 #: playermanager.cpp:363
 #, kde-format
@@ -1184,163 +1193,149 @@ msgid ""
 "JuK is unable to play the audio file<nl/><filename>%1</filename><nl/>for the "
 "following reason:<nl/><message>%2</message>"
 msgstr ""
+"JuK quyidagi sababga köra audio faylni ijro eta olmaydi:<nl/><filename>%1</"
+"filename><nl/>Sababi:<nl/><message>%2</message>"
 
 #: playlist.cpp:338
 #, kde-format
 msgid "Could not save to file %1."
-msgstr ""
+msgstr "%1 fayliga saqlab bölmadi."
 
 #: playlist.cpp:575
-#, fuzzy, kde-format
-#| msgid ""
-#| "You are about to rename the following files. Are you sure you want to "
-#| "continue?"
+#, kde-format
 msgid "You are about to open directory. Are you sure you want to continue?"
 msgid_plural ""
 "You are about to open %1 directories. Are you sure you want to continue?"
-msgstr[0] ""
-"Quyidagi fayllarning nomini oʻzgartirish arafasidasiz. Davom etishga "
-"ishonchingiz komilmi?"
+msgstr[0] "Siz jildni oçmoqçisiz. Davom etişga işonçingiz komilmi?"
+msgstr[1] "Siz %1 ta jildni oçmoqçisiz. Davom etişga işonçingiz komilmi?"
 
 #: playlist.cpp:578
 #, kde-format
 msgctxt "@title:window"
 msgid "Open Containing Folder"
-msgstr ""
+msgstr "Saqlovçi jildni oçiş"
 
 #: playlist.cpp:802
-#, fuzzy, kde-format
+#, kde-format
 msgid "Could not delete these files"
-msgstr "Koʻrsatilgan fayllarni oʻchirib boʻlmadi."
+msgstr "Uşbu fayllarni öçirib bölmadi"
 
 #: playlist.cpp:803
-#, fuzzy, kde-format
+#, kde-format
 msgid "Could not move these files to the Trash"
-msgstr "Ushbu bandlarni olib tashlashni istaysizmi?"
+msgstr "Uşbu fayllarni Çiqindi qutisiga ötkazib bölmadi"
 
 #: playlist.cpp:1280
-#, fuzzy, kde-format
-#| msgid "Track Name"
+#, kde-format
 msgctxt "@title:column"
 msgid "Track Name"
-msgstr "Qoʻshiqning nomi"
+msgstr "Trek nomi"
 
 #: playlist.cpp:1281
-#, fuzzy, kde-format
-#| msgid "Artist"
+#, kde-format
 msgctxt "@title:column"
 msgid "Artist"
-msgstr "Sanʼatkor"
+msgstr "Ijroçi"
 
 #: playlist.cpp:1282
-#, fuzzy, kde-format
-#| msgid "Album"
+#, kde-format
 msgctxt "@title:column"
 msgid "Album"
 msgstr "Albom"
 
 #: playlist.cpp:1283
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@title:column, CD track number"
 msgid "Track"
-msgstr "Qoʻshiqning nomi"
+msgstr "Trek"
 
 #: playlist.cpp:1284
-#, fuzzy, kde-format
-#| msgid "Genre"
+#, kde-format
 msgctxt "@title:column"
 msgid "Genre"
 msgstr "Janr"
 
 #: playlist.cpp:1285
-#, fuzzy, kde-format
-#| msgid "Year"
+#, kde-format
 msgctxt "@title:column"
 msgid "Year"
 msgstr "Yil"
 
 #: playlist.cpp:1286
-#, fuzzy, kde-format
-#| msgid "Length"
+#, kde-format
 msgctxt "@title:column"
 msgid "Length"
-msgstr "Uzunligi"
+msgstr "Uzunlik"
 
 #: playlist.cpp:1287
 #, kde-format
 msgctxt "@title:column"
 msgid "Bitrate"
-msgstr ""
+msgstr "Bitreyt"
 
 #: playlist.cpp:1288
-#, fuzzy, kde-format
-#| msgid "Comment"
+#, kde-format
 msgctxt "@title:column"
 msgid "Comment"
 msgstr "Izoh"
 
 #: playlist.cpp:1289
-#, fuzzy, kde-format
-#| msgid "File Name"
+#, kde-format
 msgctxt "@title:column"
 msgid "File Name"
-msgstr "Faylning nomi"
+msgstr "Fayl nomi"
 
 #: playlist.cpp:1290
-#, fuzzy, kde-format
-#| msgid "File Name (full path)"
+#, kde-format
 msgctxt "@title:column"
 msgid "File Name (Full Path)"
-msgstr "Faylning nomi (toʻliq yoʻl)"
+msgstr "Fayl nomi (töliq yöl)"
 
 #: playlist.cpp:1471
-#, fuzzy, kde-format
-#| msgid "&Show Columns"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "&Show Columns"
-msgstr "&Ustunlarni koʻrsatish"
+msgstr "Ustunlarni &körsatiş"
 
 #: playlist.cpp:1579
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Add to Play Queue"
-msgstr "Oʻynash/Vaqtincha toʻxtatish"
+msgstr "Ijro navbatiga qöşiş"
 
 #: playlist.cpp:1593
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Edit"
-msgstr "%1ni tahrirlash"
+msgstr "Tahrirlaş"
 
 #: playlist.cpp:1607
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Create Playlist From Selected Items…"
-msgstr "Tanlangan koʻshiqlardan roʻyxat yaratish"
+msgstr "Tanlangan elementlardan pleylist yaratiş…"
 
 #: playlist.cpp:1973
-#, fuzzy, kde-format
-#| msgid "Edit '%1'"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Edit “%1”"
-msgstr "%1ni tahrirlash"
+msgstr "“%1” ni tahrirlaş"
 
 #: playlist.cpp:2050
 #, kde-format
 msgid "This will edit multiple files. Are you sure?"
-msgstr ""
+msgstr "Bu bir neçta faylni tahrirlaydi. Işonçingiz komilmi?"
 
 #: playlist.cpp:2052
-#, fuzzy, kde-format
+#, kde-format
 msgid "Edit"
-msgstr "%1ni tahrirlash"
+msgstr "Tahrirlaş"
 
 #: playlist.cpp:2109
-#, fuzzy, kde-format
-#| msgid "Create New Playlist"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Create New Playlist"
-msgstr "Yangi qoʻshiq roʻyxatini yaratish"
+msgstr "Yangi pleylist yaratiş"
 
 #: playlist.cpp:2118
 #, kde-format
@@ -1348,130 +1343,124 @@ msgid ""
 "Manual column widths have been enabled. You can switch back to automatic "
 "column sizes in the view menu."
 msgstr ""
+"Ustun kengliklarini qölda sozlaş yoqildi. Köriniş menyusida avtomatik ustun "
+"ölçamlariga qaytişingiz mumkin."
 
 #: playlist.cpp:2121
 #, kde-format
 msgctxt "@title:window"
 msgid "Manual Column Widths Enabled"
-msgstr ""
+msgstr "Ustun kengliklarini qölda sozlaş yoqildi"
 
 #: playlistbox.cpp:108
-#, fuzzy, kde-format
-#| msgid "View Modes"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "View Modes"
-msgstr "Koʻrish usullari"
+msgstr "Köriniş rejimlari"
 
 #: playlistbox.cpp:168
-#, fuzzy, kde-format
-#| msgid "Show &History"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Show &History"
-msgstr "Tarixni &koʻrsatish"
+msgstr "&Tarixni körsatiş"
 
 #: playlistbox.cpp:229 playlistcollection.cpp:424
 #, kde-format
 msgctxt "@action:button, verb, copy the playlist"
 msgid "Duplicate"
-msgstr ""
+msgstr "Nusxasini yaratiş"
 
 #: playlistbox.cpp:424
 #, kde-format
 msgid "Do you want to delete these files from the disk as well?"
-msgstr ""
+msgstr "Uşbu fayllarni diskdan ham öçirişni xohlaysizmi?"
 
 #: playlistbox.cpp:425
 #, kde-format
 msgctxt "@action:button"
 msgid "Keep"
-msgstr ""
+msgstr "Qoldiriş"
 
 #: playlistbox.cpp:437
-#, fuzzy, kde-format
+#, kde-format
 msgid "Could not delete these files."
-msgstr "Koʻrsatilgan fayllarni oʻchirib boʻlmadi."
+msgstr "Uşbu fayllarni öçirib bölmadi."
 
 #: playlistbox.cpp:445
-#, fuzzy, kde-format
+#, kde-format
 msgid "Are you sure you want to remove these playlists from your collection?"
-msgstr "Ushbu bandlarni olib tashlashni istaysizmi?"
+msgstr "Uşbu pleylistlarni töplamingizdan olib taşlaşga işonçingiz komilmi?"
 
 #: playlistbox.cpp:448
-#, fuzzy, kde-format
-#| msgid "Remove Items?"
+#, kde-format
 msgctxt "@title:window"
 msgid "Remove Items?"
-msgstr "Bandlarni olib tashlash"
+msgstr "Elementlarni olib taşlaysizmi?"
 
 #: playlistbox.cpp:449
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:button"
 msgid "&Remove"
-msgstr "&Olib tashlash"
+msgstr "&Olib taşlaş"
 
 #: playlistbox.cpp:653
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Hid&e"
-msgstr ""
+msgstr "&Yaşiriş"
 
 #: playlistbox.cpp:657 playlistcollection.cpp:946
-#, fuzzy, kde-format
-#| msgid "R&emove"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "R&emove"
-msgstr "&Olib tashlash"
+msgstr "O&lib taşlaş"
 
 #: playlistcollection.cpp:207
 #, kde-format
 msgid "Dynamic List"
-msgstr ""
+msgstr "Dinamik röyxat"
 
 #: playlistcollection.cpp:248
-#, fuzzy, kde-format
+#, kde-format
 msgid "Now Playing"
-msgstr "Oʻynashni toʻxtatish"
+msgstr "Hozir ijro etilmoqda"
 
 #: playlistcollection.cpp:347
 #, kde-format
 msgid ""
 "Do you want to add these items to the current list or to the collection list?"
 msgstr ""
+"Uşbu elementlarni joriy röyxatga yoki töplam röyxatiga qöşişni xohlaysizmi?"
 
 #: playlistcollection.cpp:349
-#, fuzzy, kde-format
-#| msgid "Current"
+#, kde-format
 msgctxt "@action:button, current playlist"
 msgid "Current"
 msgstr "Joriy"
 
 #: playlistcollection.cpp:350
-#, fuzzy, kde-format
-#| msgid "Collection"
+#, kde-format
 msgctxt "@action:button"
 msgid "Collection"
-msgstr "Toʻplam"
+msgstr "Töplam"
 
 #: playlistcollection.cpp:412
-#, fuzzy, kde-format
-#| msgid "Rename"
+#, kde-format
 msgctxt "@action:button"
 msgid "Rename"
-msgstr "Nomini oʻzgartirish"
+msgstr "Qayta nomlaş"
 
 #: playlistcollection.cpp:515
-#, fuzzy, kde-format
-#| msgid "Create New Playlist"
+#, kde-format
 msgctxt "@action:button"
 msgid "Create Search Playlist"
-msgstr "Yangi qoʻshiq roʻyxatini yaratish"
+msgstr "Qidiriş pleylistini yaratiş"
 
 #: playlistcollection.cpp:540
-#, fuzzy, kde-format
-#| msgid "Create New Playlist"
+#, kde-format
 msgctxt "@action:button"
 msgid "Create Folder Playlist"
-msgstr "Yangi qoʻshiq roʻyxatini yaratish"
+msgstr "Jild pleylistini yaratiş"
 
 #: playlistcollection.cpp:580
 #, kde-format
@@ -1481,359 +1470,339 @@ msgstr "Tarix"
 #: playlistcollection.cpp:746
 #, kde-format
 msgid "Please enter a name for this playlist:"
-msgstr "Iltimos koʻshiq roʻyxatining nomini kiriting:"
+msgstr "Uşbu pleylist uçun nom kiriting:"
 
 #: playlistcollection.cpp:890
-#, fuzzy, kde-format
-#| msgid "&New"
+#, kde-format
 msgctxt "@action:inmenu, new playlist"
 msgid "&New"
 msgstr "&Yangi"
 
 #: playlistcollection.cpp:893
-#, fuzzy, kde-format
-#| msgid "&Empty Playlist..."
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "&Empty Playlist…"
-msgstr "&Boʻsh qoʻshiq roʻyxati"
+msgstr "&Böş pleylist…"
 
 #: playlistcollection.cpp:897
-#, fuzzy, kde-format
-#| msgid "&Search Playlist..."
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "&Search Playlist…"
-msgstr "Qoʻshiq &roʻyxatida qidirish"
+msgstr "&Qidiriş pleylisti…"
 
 #: playlistcollection.cpp:901
-#, fuzzy, kde-format
-#| msgid "Playlist From &Folder..."
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Playlist From &Folder…"
-msgstr "&Jilddan qoʻshiq roʻyxati"
+msgstr "&Jilddan pleylist…"
 
 #: playlistcollection.cpp:909
-#, fuzzy, kde-format
-#| msgid "&Guess Tag Information"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "&Guess Tag Information"
-msgstr "&Tegni tahminlash"
+msgstr "Teg maʼlumotlarini &taxmin qiliş"
 
 #: playlistcollection.cpp:914
-#, fuzzy, kde-format
-#| msgid "From &File Name"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "From &File Name"
-msgstr "Faylning &nomidan"
+msgstr "&Fayl nomidan"
 
 #: playlistcollection.cpp:918
-#, fuzzy, kde-format
-#| msgid "From &Internet"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "From &Internet"
 msgstr "&Internetdan"
 
 #: playlistcollection.cpp:923
-#, fuzzy, kde-format
-#| msgid "Guess Tag Information From &File Name"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Guess Tag Information From &File Name"
-msgstr "Tegni &faylning nomidan tahminlash"
+msgstr "&Fayl nomidan teg maʼlumotlarini taxmin qiliş"
 
 #: playlistcollection.cpp:930
-#, fuzzy, kde-format
-#| msgid "Play First Track"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Play First Track"
-msgstr "Birinchi qoʻshiqni oʻynash"
+msgstr "Birinçi trekni ijro etiş"
 
 #: playlistcollection.cpp:932
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Play Next Album"
-msgstr ""
+msgstr "Keyingi albomni ijro etiş"
 
 #: playlistcollection.cpp:939
-#, fuzzy, kde-format
-#| msgid "Add &Folder..."
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Manage &Folders…"
-msgstr "&Jildni qoʻshish"
+msgstr "&Jildlarni boşqariş…"
 
 #: playlistcollection.cpp:941
-#, fuzzy, kde-format
-#| msgid "Rename"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "&Rename…"
-msgstr "Nomini oʻzgartirish"
+msgstr "&Qayta nomlaş…"
 
 #: playlistcollection.cpp:943
 #, kde-format
 msgctxt "@action:inmenu, verb, copy the playlist"
 msgid "D&uplicate…"
-msgstr ""
+msgstr "&Nusxasini yaratiş…"
 
 #: playlistcollection.cpp:948
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Reload"
-msgstr ""
+msgstr "Qayta yuklaş"
 
 #: playlistcollection.cpp:950
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Edit Search…"
-msgstr ""
+msgstr "Qidirişni tahrirlaş…"
 
 #: playlistcollection.cpp:953
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Delete"
-msgstr ""
+msgstr "&Öçiriş"
 
 #: playlistcollection.cpp:955
-#, fuzzy, kde-format
-#| msgid "Refresh"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Refresh"
-msgstr "Yangilash"
+msgstr "Yangilaş"
 
 #: playlistcollection.cpp:957
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Containing Folder"
-msgstr ""
+msgstr "Saqlovçi jildni oçiş"
 
 #: playlistcollection.cpp:959
-#, fuzzy, kde-format
-#| msgid "&Rename File"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "&Rename File"
-msgstr "&Faylning nomini oʻzgartirish"
+msgstr "Fayl nomini ö&zgartiriş"
 
 #: playlistcollection.cpp:964
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Show &Play Queue"
-msgstr "Oʻynash/Vaqtincha toʻxtatish"
+msgstr "&Ijro navbatini körsatiş"
 
 #: playlistcollection.h:183
 #, kde-format
 msgid "Create New Playlist"
-msgstr "Yangi qoʻshiq roʻyxatini yaratish"
+msgstr "Yangi pleylist yaratiş"
 
 #: playlistcollection.h:186
 #, kde-format
 msgid "Playlist"
-msgstr "Qoʻshiq roʻyxati"
+msgstr "Pleylist"
 
 #: playlistsplitter.cpp:158
-#, fuzzy, kde-format
-#| msgid "Show &Search Bar"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Show &Search Bar"
-msgstr "Qidirish pane&lini koʻrsatish"
+msgstr "&Qidiriş panelini körsatiş"
 
 #: playlistsplitter.cpp:161
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Edit Track Search"
-msgstr ""
+msgstr "Trek qidirişini tahrirlaş"
 
 #: scrobbleconfigdlg.cpp:38
-#, fuzzy, kde-format
-#| msgid "Configure Shortcuts"
+#, kde-format
 msgctxt "@title:window"
 msgid "Configure Scrobbling"
-msgstr "Tugmalar birikmasini moslash"
+msgstr "Skrobblingni sozlaş"
 
 #: scrobbleconfigdlg.cpp:42
 #, kde-format
 msgctxt "@action:button"
 msgid "Test Login…"
-msgstr ""
+msgstr "Kirişni sinab köriş…"
 
 #: scrobbleconfigdlg.cpp:49
 #, kde-format
 msgid ""
 "Please enter your <a href=\"https://last.fm/\">last.fm</a> login credentials:"
 msgstr ""
+"<a href=\"https://last.fm/\">last.fm</a> kiriş maʼlumotlaringizni kiriting:"
 
 #: scrobbleconfigdlg.cpp:53
-#, fuzzy, kde-format
-#| msgid "Rename"
+#, kde-format
 msgid "Username:"
-msgstr "Nomini oʻzgartirish"
+msgstr "Foydalanuvçi nomi:"
 
 #: scrobbleconfigdlg.cpp:54
 #, kde-format
 msgid "Password:"
-msgstr ""
+msgstr "Parol:"
 
 #: scrobbleconfigdlg.cpp:84
 #, kde-format
 msgid ""
 "KWallet is unavailable, your Last.fm credentials will be stored without "
 "encryption."
-msgstr ""
+msgstr "KWallet mavjud emas, Last.fm maʼlumotlaringiz şifrlanmasdan saqlanadi."
 
 #: scrobbleconfigdlg.cpp:85
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@title:window"
 msgid "KWallet Unavailable"
-msgstr "Jildni olib tashlash"
+msgstr "KWallet mavjud emas"
 
 #: scrobbleconfigdlg.cpp:128
 #, kde-format
 msgid "Validating login…"
-msgstr ""
+msgstr "Kiriş tekşirilmoqda…"
 
 #: scrobbleconfigdlg.cpp:138
 #, kde-format
 msgid "Login invalid."
-msgstr ""
+msgstr "Kiriş maʼlumotlari yaroqsiz."
 
 #: scrobbleconfigdlg.cpp:146
 #, kde-format
 msgid "Login valid."
-msgstr ""
+msgstr "Kiriş maʼlumotlari töğri."
 
 #: searchwidget.cpp:73
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Normal matching"
-msgstr ""
+msgstr "Oddiy moslik"
 
 #: searchwidget.cpp:74
-#, fuzzy, kde-format
-#| msgid "Case Sensitive"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Case sensitive"
-msgstr "Katta-kichik harfni farqlash"
+msgstr "Katta-kiçik harfni inobatga oliş"
 
 #: searchwidget.cpp:75
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Pattern matching"
-msgstr ""
+msgstr "Şablon böyiça moslik"
 
 #: searchwidget.cpp:169
 #, kde-format
 msgctxt "@title:column"
 msgid "All Visible"
-msgstr ""
+msgstr "Barçasi körinadigan"
 
 #: searchwidget.cpp:200
-#, fuzzy, kde-format
-#| msgid "Search:"
+#, kde-format
 msgid "Search…"
-msgstr "Qidirish:"
+msgstr "Qidiriş…"
 
 #: slider.cpp:127
 #, kde-format
 msgid "Volume"
-msgstr "Tovush"
+msgstr "Tovuş"
 
 #: slider.cpp:128
 #, kde-format
 msgid "100%"
-msgstr ""
+msgstr "100%"
 
 #: slider.cpp:129
 #, kde-format
 msgid "80%"
-msgstr ""
+msgstr "80%"
 
 #: slider.cpp:130
 #, kde-format
 msgid "60%"
-msgstr ""
+msgstr "60%"
 
 #: slider.cpp:131
 #, kde-format
 msgid "40%"
-msgstr ""
+msgstr "40%"
 
 #: slider.cpp:132
 #, kde-format
 msgid "20%"
-msgstr ""
+msgstr "20%"
 
 #: slider.cpp:133
 #, kde-format
 msgid "0%"
-msgstr ""
+msgstr "0%"
 
 #: slideraction.cpp:73
 #, kde-format
 msgid "Seeking is not supported in this file with your audio settings."
-msgstr ""
+msgstr "Audio sozlamalaringiz bilan uşbu faylda ötkaziş qöllab-quvvatlanmaydi."
 
 #: statuslabel.cpp:85
-#, fuzzy, kde-format
-#| msgid "Jump to the currently playing item"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Jump to the currently playing item"
-msgstr "Joriy koʻshiqga oʻtish"
+msgstr "Hozirda ijro etilayotgan elementga ötiş"
 
 #: statuslabel.cpp:115
-#, fuzzy, kde-format
+#, kde-format
 msgid "1 item"
 msgid_plural "%1 items"
-msgstr[0] "1 band"
+msgstr[0] "1 ta element"
+msgstr[1] "%1 ta element"
 
 #: systemtray.cpp:161
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Redisplay Popup"
-msgstr ""
+msgstr "Qalqib çiquvçi oynani qayta körsatiş"
 
 #: tageditor.cpp:468
 #, kde-format
 msgid "Show &Tag Editor"
-msgstr "Teg tahrirchini &koʻrsatish"
+msgstr "&Teg tahrirlovçisini körsatiş"
 
 #: tageditor.cpp:472
 #, kde-format
 msgid "&Save"
-msgstr ""
+msgstr "&Saqlaş"
 
 #: tageditor.cpp:588
 #, kde-format
 msgid "Do you want to save your changes to:\n"
-msgstr ""
+msgstr "Özgarişlaringizni quyidagiga saqlaşni xohlaysizmi:\n"
 
 #: tageditor.cpp:590
-#, fuzzy, kde-format
-#| msgid "Save Changes"
+#, kde-format
 msgctxt "@title:window"
 msgid "Save Changes"
-msgstr "Oʻzgarishlarni saqlash"
+msgstr "Özgarişlarni saqlaş"
 
 #. i18n: ectx: property (text), widget (QLabel, fileNameLabel)
 #: tageditor.ui:19
-#, fuzzy, kde-format
-#| msgid "&File name:"
+#, kde-format
 msgid "F&ile name:"
-msgstr "&Faylning nomi:"
+msgstr "&Fayl nomi:"
 
 #. i18n: ectx: property (text), widget (QLabel, trackLabel)
 #: tageditor.ui:29
-#, fuzzy, kde-format
-#| msgid "&Track name:"
+#, kde-format
 msgid "T&rack:"
-msgstr "&Qoʻshiqning nomi:"
+msgstr "&Trek:"
 
 #. i18n: ectx: property (text), widget (QLabel, artistNameLabel)
 #: tageditor.ui:39
 #, kde-format
 msgid "&Artist name:"
-msgstr "&Sanʼatkor:"
+msgstr "&Ijroçi ismi:"
 
 #. i18n: ectx: property (text), widget (QLabel, albumNameLabel)
 #: tageditor.ui:49
 #, kde-format
 msgid "Album &name:"
-msgstr "&Albom:"
+msgstr "Albom &nomi:"
 
 #. i18n: ectx: property (text), widget (QLabel, genreLabel)
 #: tageditor.ui:59
@@ -1849,29 +1818,27 @@ msgstr "&Yil:"
 
 #. i18n: ectx: property (text), widget (QLabel, lengthLabel)
 #: tageditor.ui:96
-#, fuzzy, kde-format
-#| msgid "Length:"
+#, kde-format
 msgid "&Length:"
-msgstr "Uzunligi:"
+msgstr "&Davomiyligi:"
 
 #. i18n: ectx: property (text), widget (QLabel, bitrateLabel)
 #: tageditor.ui:106
 #, kde-format
 msgid "&Bitrate:"
-msgstr ""
+msgstr "&Bitreyt:"
 
 #. i18n: ectx: property (text), widget (QLabel, commentLabel)
 #: tageditor.ui:116
 #, kde-format
 msgid "&Comment:"
-msgstr "&Izoh:"
+msgstr "I&zoh:"
 
 #. i18n: ectx: property (text), widget (QLabel, trackNameLabel)
 #: tageditor.ui:184
-#, fuzzy, kde-format
-#| msgid "&Track name:"
+#, kde-format
 msgid "Trac&k name:"
-msgstr "&Qoʻshiqning nomi:"
+msgstr "Tre&k nomi:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, artistNameEnable)
 #. i18n: ectx: property (text), widget (QCheckBox, trackNameEnable)
@@ -1884,19 +1851,19 @@ msgstr "&Qoʻshiqning nomi:"
 #: tageditor.ui:237 tageditor.ui:247 tageditor.ui:257
 #, kde-format
 msgid "Enable"
-msgstr "Yoqish"
+msgstr "Yoqiş"
 
 #: tagguesserconfigdlg.cpp:39
 #, kde-format
 msgctxt "@title:window"
 msgid "Tag Guesser Configuration"
-msgstr ""
+msgstr "Teg taxminçisi sozlamalari"
 
 #. i18n: ectx: property (toolTip), widget (QTreeView, lvSchemes)
 #: tagguesserconfigdlgwidget.ui:18
 #, kde-format
 msgid "Currently used file name schemes"
-msgstr ""
+msgstr "Hozirda işlatilayotgan fayl nomi sxemalari"
 
 #. i18n: ectx: property (whatsThis), widget (QTreeView, lvSchemes)
 #: tagguesserconfigdlgwidget.ui:29
@@ -1919,12 +1886,29 @@ msgid ""
 "since the tag guesser will go through the list from the top to the bottom, "
 "and use the first matching scheme."
 msgstr ""
+"Bu yerda qöşiqning kontekst menyusidagi \"Fayl nomidan teg maʼlumotlarini "
+"taxmin qiliş\" bandi fayl nomidan teg maʼlumotlarini ajratib oliş uçun "
+"foydalanadigan hozirda sozlangan fayl nomi sxemalarini körişingiz mumkin. "
+"Har bir satr quyidagi örinboşarlardan birini öz içiga olişi mumkin:<ul>\n"
+"<li>%t: Sarlavha</li>\n"
+"<li>%a: Ijroçi</li>\n"
+"<li>%A: Albom</li>\n"
+"<li>%T: Trek</li>\n"
+"<li>%c: Izoh</li>\n"
+"</ul>\n"
+"Masalan, \"[%T] %a - %t\" fayl nomi sxemasi \"[01] Deep Purple - Smoke on "
+"the water\" ga mos keladi, lekin \"(Deep Purple) Smoke on the water\" ga mos "
+"kelmaydi. Ikkinçi nom uçun \"(%a) %t\" sxemasidan foydalanişingiz kerak.<p/"
+">\n"
+"Sxemalarning röyxatda paydo böliş tartibi muhim ekanligini unutmang, çunki "
+"teg taxminçisi röyxatni yuqoridan pastga qarab tekşiradi va birinçi mos "
+"kelgan sxemadan foydalanadi."
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, bMoveUp)
 #: tagguesserconfigdlgwidget.ui:42
 #, kde-format
 msgid "Move scheme up"
-msgstr ""
+msgstr "Sxemani yuqoriga siljitiş"
 
 #. i18n: ectx: property (whatsThis), widget (QToolButton, bMoveUp)
 #: tagguesserconfigdlgwidget.ui:45
@@ -1932,12 +1916,14 @@ msgstr ""
 msgid ""
 "Press this button to move the currently selected scheme one step upwards."
 msgstr ""
+"Hozirda tanlangan sxemani bir qadam yuqoriga siljitiş uçun uşbu tugmani "
+"bosing."
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, bMoveDown)
 #: tagguesserconfigdlgwidget.ui:55
 #, kde-format
 msgid "Move scheme down"
-msgstr ""
+msgstr "Sxemani pastga siljitiş"
 
 #. i18n: ectx: property (whatsThis), widget (QToolButton, bMoveDown)
 #: tagguesserconfigdlgwidget.ui:58
@@ -1945,49 +1931,50 @@ msgstr ""
 msgid ""
 "Press this button to move the currently selected scheme one step downwards."
 msgstr ""
+"Hozirda tanlangan sxemani bir qadam pastga siljitiş uçun uşbu tugmani bosing."
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, bAdd)
 #: tagguesserconfigdlgwidget.ui:68
 #, kde-format
 msgid "Add a new scheme"
-msgstr ""
+msgstr "Yangi sxema qöşiş"
 
 #. i18n: ectx: property (whatsThis), widget (QPushButton, bAdd)
 #: tagguesserconfigdlgwidget.ui:71
 #, kde-format
 msgid "Press this button to add a new file name scheme to the end of the list."
 msgstr ""
+"Röyxat oxiriga yangi fayl nomi sxemasini qöşiş uçun uşbu tugmani bosing."
 
 #. i18n: ectx: property (text), widget (QPushButton, bAdd)
 #: tagguesserconfigdlgwidget.ui:74
 #, kde-format
 msgid "&Add"
-msgstr "&Qoʻshish"
+msgstr "&Qöşiş"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, bModify)
 #: tagguesserconfigdlgwidget.ui:81
 #, kde-format
 msgid "Modify scheme"
-msgstr ""
+msgstr "Sxemani özgartiriş"
 
 #. i18n: ectx: property (whatsThis), widget (QPushButton, bModify)
 #: tagguesserconfigdlgwidget.ui:84
 #, kde-format
 msgid "Press this button to modify the currently selected scheme."
-msgstr ""
+msgstr "Hozirda tanlangan sxemani özgartiriş uçun uşbu tugmani bosing."
 
 #. i18n: ectx: property (text), widget (QPushButton, bModify)
 #: tagguesserconfigdlgwidget.ui:87
 #, kde-format
 msgid "&Modify"
-msgstr ""
+msgstr "Ö&zgartiriş"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, bRemove)
 #: tagguesserconfigdlgwidget.ui:94
-#, fuzzy, kde-format
-#| msgid "Remove Items?"
+#, kde-format
 msgid "Remove scheme"
-msgstr "Bandlarni olib tashlash"
+msgstr "Sxemani olib taşlaş"
 
 #. i18n: ectx: property (whatsThis), widget (QPushButton, bRemove)
 #: tagguesserconfigdlgwidget.ui:97
@@ -1995,12 +1982,13 @@ msgstr "Bandlarni olib tashlash"
 msgid ""
 "Press this button to remove the currently selected scheme from the list."
 msgstr ""
+"Hozirda tanlangan sxemani röyxatdan olib taşlaş uçun uşbu tugmani bosing."
 
 #. i18n: ectx: property (text), widget (QPushButton, bRemove)
 #: tagguesserconfigdlgwidget.ui:100
-#, fuzzy, kde-format
+#, kde-format
 msgid "&Remove"
-msgstr "&Olib tashlash"
+msgstr "&Olib taşlaş"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: tagguesserconfigdlgwidget.ui:128
@@ -2013,18 +2001,22 @@ msgid ""
 "%T: Track\n"
 "%c: Comment"
 msgstr ""
+"Quyidagi örinboşarlardan foydalanişingiz mumkin:\n"
+"%t: Sarlavha\n"
+"%A: Albom\n"
+"%a: Ijroçi\n"
+"%T: Trek\n"
+"%c: Izoh"
 
 #: tagrenameroptions.cpp:100
-#, fuzzy
 msgctxt "song title"
 msgid "Title"
-msgstr "Vaqt"
+msgstr "Sarlavha"
 
 #: tagrenameroptions.cpp:112
-#, fuzzy
 msgctxt "cd track number"
 msgid "Track"
-msgstr "Qoʻshiqning nomi"
+msgstr "Trek"
 
 #: tagrenameroptions.cpp:120
 msgid "Year"
@@ -2033,7 +2025,7 @@ msgstr "Yil"
 #: tagrenameroptions.cpp:126
 msgctxt "unknown renamer category"
 msgid "Unknown"
-msgstr ""
+msgstr "Nomaʼlum"
 
 #: tagtransactionmanager.cpp:110
 #, kde-format
@@ -2041,76 +2033,74 @@ msgid ""
 "This file already exists.\n"
 "Do you want to replace it?"
 msgstr ""
-"Bu fayl allaqachon mavjud.\n"
-"Uni almashtirishni istaysizmi?"
+"Uşbu fayl allaqaçon mavjud.\n"
+"Uni almaştirişni xohlaysizmi?"
 
 #: tagtransactionmanager.cpp:111
-#, fuzzy, kde-format
-#| msgid "File Exists"
+#, kde-format
 msgctxt "@title:window"
 msgid "File Exists"
-msgstr "Fayl allaqachon mavjud"
+msgstr "Fayl mavjud"
 
 #: tagtransactionmanager.cpp:111
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:button"
 msgid "Replace"
-msgstr "Nomini oʻzgartirish"
+msgstr "Almaştiriş"
 
 #: tagtransactionmanager.cpp:176
 #, kde-format
 msgid "The following files were unable to be changed."
-msgstr ""
+msgstr "Quyidagi fayllarni özgartirib bölmadi."
 
 #: tagtransactionmanager.cpp:178
 #, kde-format
 msgctxt "@title:window"
 msgid "Error"
-msgstr ""
+msgstr "Xato"
 
 #: treeviewitemplaylist.cpp:48
 #, kde-format
 msgid "artist"
-msgstr "Sanʼatkor"
+msgstr "ijroçi"
 
 #: treeviewitemplaylist.cpp:50
 #, kde-format
 msgid "genre"
-msgstr "Janr"
+msgstr "janr"
 
 #: treeviewitemplaylist.cpp:52
 #, kde-format
 msgid "album"
-msgstr "Albom"
+msgstr "albom"
 
 #: treeviewitemplaylist.cpp:56
 #, kde-format
 msgid "You are about to change the %1 on these files."
-msgstr ""
+msgstr "Siz uşbu fayllardagi %1 ni özgartirmoqçisiz."
 
 #: treeviewitemplaylist.cpp:58
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@title:window"
 msgid "Change Track Tags"
-msgstr "Qoʻshiqning nomi"
+msgstr "Trek teglarini özgartiriş"
 
 #: upcomingplaylist.cpp:31
-#, fuzzy, kde-format
+#, kde-format
 msgid "Play Queue"
-msgstr "Oʻynash/Vaqtincha toʻxtatish"
+msgstr "Ijro navbati"
 
 #: viewmode.cpp:66
 #, kde-format
 msgctxt "the normal viewing mode"
 msgid "Default"
-msgstr ""
+msgstr "Standart"
 
 #: viewmode.cpp:123
-#, fuzzy, kde-format
-#| msgid "Compact"
+#, kde-format
 msgctxt "compact viewing mode"
 msgid "Compact"
-msgstr "Ixcham"
+msgstr "Qisqaça (Ixçam)"
 
 #: viewmode.cpp:152
 #, kde-format
@@ -2120,7 +2110,7 @@ msgstr "Daraxt"
 #: viewmode.cpp:282
 #, kde-format
 msgid "Artists"
-msgstr "Sanʼatkorlar"
+msgstr "Ijroçilar"
 
 #: viewmode.cpp:285
 #, kde-format
@@ -2136,113 +2126,21 @@ msgstr "Janrlar"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Mute/Unmute"
-msgstr ""
+msgstr "Ovozni öçiriş/yoqiş"
 
 #: volumepopupbutton.cpp:114
 #, kde-format
 msgid "%1%"
-msgstr ""
+msgstr "%1%"
 
 #: volumepopupbutton.cpp:123 volumepopupbutton.cpp:134
-#, fuzzy, kde-format
-#| msgid "Volume Up"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Volume: %1% (muted)"
-msgstr "Tovush balan"
+msgstr "Tovuş balandligi: %1% (öçirilgan)"
 
 #: volumepopupbutton.cpp:123
-#, fuzzy, kde-format
-#| msgid "Volume Up"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Volume: %1%"
-msgstr "Tovush balan"
-
-#~ msgid "&Rename..."
-#~ msgstr "No&mini oʻzgartirish"
-
-#, fuzzy
-#~| msgid "Artists"
-#~ msgid "<All Artists>"
-#~ msgstr "Sanʼatkorlar"
-
-#~ msgid "Remove Cover"
-#~ msgstr "Muqovani olib tashlash"
-
-#, fuzzy
-#~ msgid "Are you sure you want to delete these covers?"
-#~ msgstr "Ushbu bandlarni olib tashlashni istaysizmi?"
-
-#, fuzzy
-#~ msgid "Select Cover Image File"
-#~ msgstr "&Ustunlarni koʻrsatish"
-
-#, fuzzy
-#~ msgid "&View Cover"
-#~ msgstr "Koʻrish usullari"
-
-#, fuzzy
-#~ msgid "Get Cover From &Internet..."
-#~ msgstr "&Internetdan"
-
-#, fuzzy
-#~ msgid "Show Cover &Manager"
-#~ msgstr "&Ustunlarni koʻrsatish"
-
-#, fuzzy
-#~ msgid "Cover found"
-#~ msgstr "Jildni olib tashlash"
-
-#, fuzzy
-#~| msgid "<All Artists>"
-#~ msgid "&lt;All Artists&gt;"
-#~ msgstr "<Hamma sanʼatkorlar>"
-
-#~ msgid "No matches found."
-#~ msgstr "Mos keladigan hech narsa topilmadi"
-
-#, fuzzy
-#~ msgid "1 day"
-#~ msgid_plural "%1 days"
-#~ msgstr[0] "1 kun"
-
-#~ msgid "Audio Mode"
-#~ msgstr "Audio usuli"
-
-#~ msgid "New Search"
-#~ msgstr "Yangi qidiruv"
-
-#~ msgid "Folders"
-#~ msgstr "Jildlar"
-
-#~ msgid "Hide &History"
-#~ msgstr "Tarixni &bekitish"
-
-#~ msgid "Hide &Search Bar"
-#~ msgstr "Qidirish panelini &bekitish"
-
-#~ msgid "Hide &Tag Editor"
-#~ msgstr "Teg tahrirchini &bekitish"
-
-#~ msgid "Cannot find the aRts soundserver."
-#~ msgstr "aRts tovush serveri topilmadi."
-
-#~ msgid "Play"
-#~ msgstr "Oʻynash"
-
-#~ msgid "Stop Playing"
-#~ msgstr "Oʻynashni toʻxtatish"
-
-#~ msgid "Forward"
-#~ msgstr "Oldinga"
-
-#~ msgid "aRts"
-#~ msgstr "aRts"
-
-#~ msgid "Show"
-#~ msgstr "Koʻrsatish"
-
-#~ msgid "Clear Search"
-#~ msgstr "Qidiruvni tozalash"
-
-#~ msgid "None"
-#~ msgstr "Yoʻq"
+msgstr "Tovuş balandligi: %1%"
