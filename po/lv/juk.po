@@ -6,13 +6,14 @@
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # Rūdofls Mazurs <rudolfs.mazurs@gmail.com>, 2012.
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: juk\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2025-05-26 16:37+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -36,31 +37,31 @@ msgstr "viesturs.zarins@mi.lu.lv, toms.trasuns@posteo.net"
 #, kde-format
 msgctxt "@title:window"
 msgid "Create Search Playlist"
-msgstr "Izveidot meklēšanas repertuāru"
+msgstr "Izveidot meklēšanas atskaņošanas sarakstu"
 
 #: advancedsearchdialog.cpp:57
 #, kde-format
 msgctxt "@label"
 msgid "Playlist name:"
-msgstr "Repertuāra nosaukums:"
+msgstr "Atskaņošanas saraksta nosaukums:"
 
 #: advancedsearchdialog.cpp:61
 #, kde-format
 msgctxt "@title:group"
 msgid "Search Criteria"
-msgstr "Meklēšanas kritērijs"
+msgstr "Meklēšanas kritēriji"
 
 #: advancedsearchdialog.cpp:66
 #, kde-format
 msgctxt "@option:radio"
 msgid "Match any of the following"
-msgstr "Atbilst jebkam no šī"
+msgstr "Atbilst jebkuram no šiem"
 
 #: advancedsearchdialog.cpp:67
 #, kde-format
 msgctxt "@option:radio"
 msgid "Match all of the following"
-msgstr "Atbilst visam no šī"
+msgstr "Atbilst visiem šiem"
 
 #: advancedsearchdialog.cpp:91
 #, kde-format
@@ -97,8 +98,8 @@ msgid ""
 "Note, however, that if the directory that these files are in is in your "
 "“scan on startup” list, they will be readded on startup."
 msgstr ""
-"Izņemot vienību no kolekcijas, tas tiks izņemts arī no visiem repertuāriem. "
-"Vai tiešām vēlaties to darīt?\n"
+"Izņemot vienumu no kolekcijas, tas tiks izņemts arī no visiem atskaņošanas "
+"sarakstiem. Vai tiešām vēlaties to darīt?\n"
 "\n"
 "Piezīme: ja datnes atrodas „skenēt, sākot darbu“ mapē, pēc nākamās "
 "programmas ieslēgšanas tās tiks atkal pievienotas."
@@ -113,22 +114,21 @@ msgstr "Rādīt atskaņoto"
 #, kde-format
 msgid "<b>1</b> file selected."
 msgid_plural "<b>%1</b> files selected."
-msgstr[0] "Izvēlēta <b>%1</b> datne."
-msgstr[1] "Izvēlētas <b>%1</b> datnes."
-msgstr[2] "Izvēlēts <b>%1</b> datņu."
+msgstr[0] "Atlasīta <b>%1</b> datne."
+msgstr[1] "Atlasītas <b>%1</b> datnes."
+msgstr[2] "Atlasīts <b>%1</b> datņu."
 
 #: deletedialog.cpp:78
 #, kde-format
 msgid ""
 "<qt>These items will be <b>permanently deleted</b> from your hard disk.</qt>"
 msgstr ""
-"<qt>Šīs vienības tiks <b>neatgriezeniski izdzēstas</b> no ierīces cietā "
-"diska.</qt>"
+"<qt>Šie vienumi tiks <b>neatgriezeniski izdzēsti</b> no cietā diska.</qt>"
 
 #: deletedialog.cpp:84
 #, kde-format
 msgid "<qt>These items will be moved to the Trash Bin.</qt>"
-msgstr "<qt>Šīs vienības tiks izmestas atkritnē.</qt>"
+msgstr "<qt>Šie vienumi tiks pārvietoti uz atkritni.</qt>"
 
 #: deletedialog.cpp:96
 #, kde-format
@@ -155,7 +155,7 @@ msgid ""
 "If checked, files will be permanently removed instead of being placed in the "
 "Trash Bin"
 msgstr ""
-"Ja ieslēgts, datnes tiks pilnībā izdzēstas, bet ne pārvietotas uz atkritni"
+"Ja ieslēgts, datnes tiks pilnībā izdzēstas, nevis pārvietotas uz atkritni"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, ddShouldDelete)
 #: deletedialogbase.ui:143
@@ -168,7 +168,7 @@ msgid ""
 "reliably undelete deleted files.</p></qt>"
 msgstr ""
 "<qt><p>Ja šis lodziņš ir atzīmēts, datnes tiks <b>neatgriezeniski izdzēstas</"
-"b>, bet ne pārvietotas uz atkritni.</p>\n"
+"b>, nevis pārvietotas uz atkritni.</p>\n"
 "\n"
 "<p><em>Lietojiet uzmanīgi</em>: vairums datņu sistēmu nespēj droši atjaunot "
 "dzēstas datnes.</p></qt>"
@@ -189,14 +189,14 @@ msgstr "Mapju saraksts"
 #: directorylistbase.ui:19
 #, kde-format
 msgid "Please choose the folders where you keep your music:"
-msgstr "Norādiet mapi, kurā glabājat mūziku:"
+msgstr "Norādiet mapes, kurās glabājat mūziku:"
 
 #. i18n: ectx: property (toolTip), widget (QListView, directoryListView)
 #. i18n: ectx: property (toolTip), widget (QListView, excludeDirectoryListView)
 #: directorylistbase.ui:34 directorylistbase.ui:117
 #, kde-format
 msgid "These folders will be scanned on startup for new files."
-msgstr "Sākot darbu, programma skenēs datnes šajās mapēs."
+msgstr "Sākot darbu, programma meklēs jaunas datnes šajās mapēs."
 
 #. i18n: ectx: property (text), widget (QPushButton, addDirectoryButton)
 #. i18n: ectx: property (text), widget (QPushButton, addExcludeDirectoryButton)
@@ -216,13 +216,13 @@ msgstr "Izņemt mapi"
 #: directorylistbase.ui:102
 #, kde-format
 msgid "Please choose the folders that should be excluded from music search:"
-msgstr "Norādiet mapes, kurās skenēšanu ignorēt:"
+msgstr "Norādiet mapes, kuras izslēgt no mūzikas meklēšanas:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, importPlaylistsCheckBox)
 #: directorylistbase.ui:183
 #, kde-format
 msgid "Import playlists"
-msgstr "Importēt repertuārus"
+msgstr "Importēt atskaņošanas sarakstus"
 
 #: exampleoptions.cpp:65 main.cpp:38 playermanager.cpp:381 playlist.cpp:1295
 #: systemtray.cpp:502 systemtray.cpp:513
@@ -253,7 +253,7 @@ msgstr "Nolasīt piemēra birkas no šīs datnes:"
 #: exampleoptionsbase.ui:81
 #, kde-format
 msgid "Enter example tags manually:"
-msgstr "Pašrocīgi ievadiet piemēra birkas:"
+msgstr "Ievadīt piemēra birkas manuāli:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, m_manualGroup)
 #: exampleoptionsbase.ui:91
@@ -349,7 +349,7 @@ msgstr "Jaunais nosaukums"
 #: filerenamer.cpp:127
 #, kde-format
 msgid "No Change"
-msgstr "Neizmainīt"
+msgstr "Nav izmaiņu"
 
 #: filerenamer.cpp:409
 #, kde-format
@@ -491,7 +491,7 @@ msgstr "„%1“ formāts"
 #, kde-format
 msgctxt "@title:group"
 msgid "When the Track’s %1 is Empty"
-msgstr "Ja celiņa „%1“ ir tukšs"
+msgstr "Ja celiņa „%1“ birka ir tukša"
 
 #: filerenameroptions.cpp:41
 #, kde-format
@@ -553,8 +553,8 @@ msgid ""
 "JuK can force the track used in a file name to have a minimum number of "
 "digits. You may want to do this for better sorting in file managers."
 msgstr ""
-"„JuK“ var uzspiest minimālo ciparu skaitu celiņa datnes nosaukumā. Tas "
-"palīdz var palīdzēt kārtot datņu pārvaldniekos."
+"„JuK“ var uzspiest minimālo ciparu skaitu celiņa datnes nosaukumā. Tas var "
+"palīdzēt kārtot datņu pārvaldniekos."
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel5)
 #: filerenameroptionsbase.ui:228
@@ -619,7 +619,7 @@ msgstr "Lietot &albuma nejaušu atskaņošanu"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Remove From Playlist"
-msgstr "Izņemt no repertuāra"
+msgstr "Izņemt no atskaņošanas saraksta"
 
 #: juk.cpp:270
 #, kde-format
@@ -631,13 +631,13 @@ msgstr "Ats&kaņot"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "P&ause"
-msgstr "&Pauze"
+msgstr "&Pauzēt"
 
 #: juk.cpp:280
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Stop"
-msgstr "&Stop"
+msgstr "&Apturēt"
 
 #: juk.cpp:283
 #, kde-format
@@ -655,13 +655,13 @@ msgstr "&Nākamais"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Loop Playlist"
-msgstr "Atkārtot &repertuāru"
+msgstr "Atkārtot &atskaņošanas sarakstu"
 
 #: juk.cpp:298
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Resize Playlist Columns Manually"
-msgstr "&Manuāli repertuāru kolonnu izmēri"
+msgstr "&Manuāli mainīt atskaņošanas saraksta kolonnu izmērus"
 
 #: juk.cpp:303
 #, kde-format
@@ -765,8 +765,8 @@ msgid ""
 "<qt>Closing the main window will keep JuK running in the system tray. Use "
 "Quit from the File menu to quit the application.</qt>"
 msgstr ""
-"<qt>Aizverot galvenā logu „JuK“ turpinās darbu sistēmas ikonu joslā. Lai "
-"izietu no „JuK“, spiediet uz „Iziet“ zem izvēlnes „Datne“.</qt>"
+"<qt>Aizverot galveno logu, „JuK“ turpinās darbu sistēmas ikonu joslā. Lai "
+"izietu no programmas, izvēlnē „Datne“ izvēlieties „Iziet“.</qt>"
 
 #: juk.cpp:514
 #, kde-format
@@ -873,15 +873,14 @@ msgstr "<i>Nekas netiek atskaņots.</i>"
 #: lyricswidget.cpp:83
 #, kde-format
 msgid "<i>Loading...</i>"
-msgstr "<i>Ielādējas...</i>"
+msgstr "<i>Ielādē...</i>"
 
 #: lyricswidget.cpp:88
 #, kde-format
 msgid ""
 "<i>Lyrics are currently unavailable for %1 (no available lyrics provider)</i>"
 msgstr ""
-"<i>Šobrīd „%1“ nav pieejami vārdi (nav pieejama vārdu pakalpojuma "
-"sniedzēja)</i>"
+"<i>Šobrīd „%1“ nav pieejami vārdi (nav pieejams vārdu nodrošinātājs)</i>"
 
 #: lyricswidget.cpp:129 lyricswidget.cpp:158
 #, kde-format
@@ -891,7 +890,7 @@ msgstr "<span style='color:red'>Kļūda, izgūstot vārdus!</span>"
 #: lyricswidget.cpp:174
 #, kde-format
 msgid "No lyrics available."
-msgstr "Vārdi nav pieejami"
+msgstr "Vārdi nav pieejami."
 
 #: lyricswidget.cpp:183
 #, kde-format
@@ -907,7 +906,7 @@ msgstr "KDE kopienas veidots mūzikas atskaņotājs un pārvaldnieks"
 #, kde-format
 msgctxt "Use copyright sign, and en dash for the year range"
 msgid "© 2002–2025, Scott Wheeler, Michael Pyne, and others"
-msgstr "© 2002—2025, Scott Wheeler, Michael Pyne un citi"
+msgstr "© 2002–2025, Scott Wheeler, Michael Pyne un citi"
 
 #: main.cpp:44
 #, kde-format
@@ -937,7 +936,7 @@ msgstr "Carl Schwan"
 #: main.cpp:46
 #, kde-format
 msgid "Porting to KDE Frameworks 6 when no one else was around"
-msgstr "Portēšana uz KDE satvaru 6, kad tuvumā nebija neviena cita"
+msgstr "Portēšana uz KDE Frameworks 6, kad neviena cita nebija"
 
 #: main.cpp:47
 #, kde-format
@@ -947,7 +946,7 @@ msgstr "Kacper Kasper"
 #: main.cpp:47
 #, kde-format
 msgid "Porting to KDE Frameworks 5 when no one else was around"
-msgstr "Portēšana uz KDE satvaru 5, kad neviena cita tuvumā nebija"
+msgstr "Portēšana uz KDE Frameworks 5, kad neviena cita nebija"
 
 #: main.cpp:48
 #, kde-format
@@ -967,7 +966,9 @@ msgstr "Martin Sandsmark"
 #: main.cpp:49
 #, kde-format
 msgid "Last.fm scrobbling support, lyrics, prepping for KDE Frameworks 5."
-msgstr "„Last.fm“ atbalsts, vārdi, sagatavošanās darbi KDE satvaram 5."
+msgstr ""
+"„Last.fm“ klausīšanās vēstures sūtīšanas atbalsts, dziesmu vārdi, "
+"sagatavošanās pārejai uz KDE Frameworks 5."
 
 #: main.cpp:50
 #, kde-format
@@ -1101,7 +1102,7 @@ msgstr "Maks Orlovich"
 #: main.cpp:62
 #, kde-format
 msgid "Making JuK friendlier to people with terabytes of music"
-msgstr "izveidoja „JuK“ draudzīgāku cilvēkiem ar terabaitiem mūzikas"
+msgstr "Padarīja „JuK“ draudzīgāku cilvēkiem ar terabaitiem mūzikas"
 
 #: main.cpp:63
 #, kde-format
@@ -1144,8 +1145,8 @@ msgid ""
 "JuK running in docked mode\n"
 "Use context menu in system tray to restore."
 msgstr ""
-"„JuK“ darbojas ikonu joslas režīmā\n"
-"Izmantojiet konteksta izvēlni, lai atjaunotu."
+"„JuK“ darbojas sistēmas ikonu joslā\n"
+"Lai atjaunotu, izmantojiet konteksta izvēlni sistēmas ikonu joslā."
 
 #: main.cpp:88
 #, kde-format
@@ -1162,18 +1163,18 @@ msgstr "Atvērt"
 #, kde-format
 msgctxt "@title:window"
 msgid "Save Playlist %1"
-msgstr "Saglabāt repertuāru „%1“"
+msgstr "Saglabāt atskaņošanas sarakstu „%1“"
 
 #: mediafiles.cpp:148
 #, kde-format
 msgctxt "For save dialog, %1 is always .m3u"
 msgid "Playlists (*%1)"
-msgstr "Repertuāri (*%1)"
+msgstr "Atskaņošanas saraksti (*%1)"
 
 #: nowplaying.cpp:320
 #, kde-format
 msgid "back to playlist"
-msgstr "atpakaļ uz repertuāru"
+msgstr "atpakaļ uz atskaņošanas sarakstu"
 
 #: playermanager.cpp:56
 #, kde-format
@@ -1190,7 +1191,7 @@ msgid ""
 "JuK is unable to play the audio file<nl/><filename>%1</filename><nl/>for the "
 "following reason:<nl/><message>%2</message>"
 msgstr ""
-"„JuK“ nevar atskaņot audio datni<nl/><filename>%1</filename><nl/> šī iemesla "
+"„JuK“ nevar atskaņot audio datni<nl/><filename>%1</filename><nl/>šī iemesla "
 "dēļ:<nl/><message>%2</message>"
 
 #: playlist.cpp:338
@@ -1311,7 +1312,7 @@ msgstr "Rediģēt"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Create Playlist From Selected Items…"
-msgstr "Izveidot repertuāru no atlasītajiem…"
+msgstr "Izveidot atskaņošanas sarakstu no atlasītajiem vienumiem…"
 
 #: playlist.cpp:1973
 #, kde-format
@@ -1333,7 +1334,7 @@ msgstr "Rediģēt"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Create New Playlist"
-msgstr "Izveidot jaunu repertuāru"
+msgstr "Izveidot jaunu atskaņošanas sarakstu"
 
 #: playlist.cpp:2118
 #, kde-format
@@ -1387,13 +1388,14 @@ msgstr "Datnes izdzēst neizdevās."
 #: playlistbox.cpp:445
 #, kde-format
 msgid "Are you sure you want to remove these playlists from your collection?"
-msgstr "Vai tiešām vēlaties dzēst šos repertuārus no jūsu kolekcijas?"
+msgstr ""
+"Vai tiešām vēlaties noņemt šos atskaņošanas sarakstus no savas kolekcijas?"
 
 #: playlistbox.cpp:448
 #, kde-format
 msgctxt "@title:window"
 msgid "Remove Items?"
-msgstr "Vai noņemt vienības?"
+msgstr "Vai noņemt vienumus?"
 
 #: playlistbox.cpp:449
 #, kde-format
@@ -1416,7 +1418,7 @@ msgstr "N&oņemt"
 #: playlistcollection.cpp:207
 #, kde-format
 msgid "Dynamic List"
-msgstr "Dinamisks repertuārs"
+msgstr "Dinamisks saraksts"
 
 #: playlistcollection.cpp:248
 #, kde-format
@@ -1453,13 +1455,13 @@ msgstr "Pārdēvēt"
 #, kde-format
 msgctxt "@action:button"
 msgid "Create Search Playlist"
-msgstr "Izveidot meklēšanas repertuāru"
+msgstr "Izveidot meklēšanas atskaņošanas sarakstu"
 
 #: playlistcollection.cpp:540
 #, kde-format
 msgctxt "@action:button"
 msgid "Create Folder Playlist"
-msgstr "Izveidot mapes repertuāru"
+msgstr "Izveidot mapes atskaņošanas sarakstu"
 
 #: playlistcollection.cpp:580
 #, kde-format
@@ -1469,7 +1471,7 @@ msgstr "Vēsture"
 #: playlistcollection.cpp:746
 #, kde-format
 msgid "Please enter a name for this playlist:"
-msgstr "Ievadiet repertuāra nosaukumu:"
+msgstr "Ievadiet atskaņošanas saraksta nosaukumu:"
 
 #: playlistcollection.cpp:890
 #, kde-format
@@ -1481,19 +1483,19 @@ msgstr "&Jauns"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Empty Playlist…"
-msgstr "&Tukšs repertuārs…"
+msgstr "&Tukšs atskaņošanas saraksts…"
 
 #: playlistcollection.cpp:897
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Search Playlist…"
-msgstr "&Meklēt repertuārā…"
+msgstr "&Meklēšanas atskaņošanas saraksts…"
 
 #: playlistcollection.cpp:901
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Playlist From &Folder…"
-msgstr "&Repertuārs no mapes…"
+msgstr "&Atskaņošanas saraksts no mapes…"
 
 #: playlistcollection.cpp:909
 #, kde-format
@@ -1547,7 +1549,7 @@ msgstr "&Pārdēvēt…"
 #, kde-format
 msgctxt "@action:inmenu, verb, copy the playlist"
 msgid "D&uplicate…"
-msgstr "…D&ublēt"
+msgstr "D&ublēt…"
 
 #: playlistcollection.cpp:948
 #, kde-format
@@ -1594,12 +1596,12 @@ msgstr "&Rādīt atskaņošanas rindu"
 #: playlistcollection.h:183
 #, kde-format
 msgid "Create New Playlist"
-msgstr "Izveidot jaunu repertuāru"
+msgstr "Izveidot jaunu atskaņošanas sarakstu"
 
 #: playlistcollection.h:186
 #, kde-format
 msgid "Playlist"
-msgstr "Repertuārs"
+msgstr "Atskaņošanas saraksts"
 
 #: playlistsplitter.cpp:158
 #, kde-format
@@ -1617,7 +1619,7 @@ msgstr "Rediģēt celiņa meklēšanu"
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Scrobbling"
-msgstr "Konfigurēt „Last.fm“ sasaisti..."
+msgstr "Konfigurēt „Last.fm“ sasaisti"
 
 #: scrobbleconfigdlg.cpp:42
 #, kde-format
@@ -1666,18 +1668,18 @@ msgstr "Pārbauda ierakstīšanos…"
 #: scrobbleconfigdlg.cpp:138
 #, kde-format
 msgid "Login invalid."
-msgstr "Ierakstīšanās neizdevās."
+msgstr "Ierakstīšanās dati nav derīgi."
 
 #: scrobbleconfigdlg.cpp:146
 #, kde-format
 msgid "Login valid."
-msgstr "Ierakstīts ir derīgs."
+msgstr "Ierakstīšanās dati ir derīgi."
 
 #: searchwidget.cpp:73
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Normal matching"
-msgstr "Normālas meklēšana"
+msgstr "Parasta atbilstība"
 
 #: searchwidget.cpp:74
 #, kde-format
@@ -1689,7 +1691,7 @@ msgstr "Reģistrjutīga"
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Pattern matching"
-msgstr "Šablona meklēšana"
+msgstr "Šablona atbilstība"
 
 #: searchwidget.cpp:169
 #, kde-format
@@ -1752,15 +1754,15 @@ msgstr "Pārlēkt uz šobrīd atskaņoto vienumu"
 #, kde-format
 msgid "1 item"
 msgid_plural "%1 items"
-msgstr[0] "%1 vienība"
-msgstr[1] "%1 vienības"
-msgstr[2] "%1 vienību"
+msgstr[0] "%1 vienums"
+msgstr[1] "%1 vienumi"
+msgstr[2] "%1 vienumu"
 
 #: systemtray.cpp:161
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Redisplay Popup"
-msgstr "Vēlreiz parādīt logu"
+msgstr "Vēlreiz parādīt uznirstošo logu"
 
 #: tageditor.cpp:468
 #, kde-format
@@ -1889,7 +1891,7 @@ msgid ""
 "since the tag guesser will go through the list from the top to the bottom, "
 "and use the first matching scheme."
 msgstr ""
-"Šeit redzamas konfigurētās datņu nosaukumu shēmas, ko izmanto „Uzminēt birku "
+"Šeit redzamas konfigurētās datņu nosaukumu shēmas, ko izmanto „Minēt birku "
 "informāciju no datnes nosaukuma“ funkcija dziesmas konteksta izvēlnē. Katra "
 "virkne var saturēt vienu no šiem vietturiem:<ul>\n"
 "<li>%t: nosaukums</li>\n"
@@ -1899,9 +1901,9 @@ msgstr ""
 "<li>%c: komentārs</li>\n"
 "</ul>\n"
 "Piemēram, shēma „[%T] %a - %t“ atbilst nosaukumam „[01] Deep Purple - Smoke "
-"on the water“ bet ne „(Deep Purple) Smoke on the water“. Otra nosaukuma "
+"on the water“, nevis „(Deep Purple) Smoke on the water“. Otra nosaukuma "
 "gadījumā būtu jālieto shēma „(%a) %t“.<p/>\n"
-"Ņemiet vērā, ka svarīga ir arī kārtība kādā shēmas ir sarakstā, jo birku "
+"Ņemiet vērā, ka svarīga ir arī secība, kādā shēmas ir sarakstā, jo birku "
 "minētājs izmantos pirmo shēmu, kas atbildīs nosaukumam."
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, bMoveUp)
@@ -2029,7 +2031,7 @@ msgid ""
 "Do you want to replace it?"
 msgstr ""
 "Šī datne jau pastāv.\n"
-"Vai vēlaties to aizvietot?"
+"Vai vēlaties to aizstāt?"
 
 #: tagtransactionmanager.cpp:111
 #, kde-format
@@ -2041,7 +2043,7 @@ msgstr "Datne jau pastāv"
 #, kde-format
 msgctxt "@action:button"
 msgid "Replace"
-msgstr "Aizvietot"
+msgstr "Aizstāt"
 
 #: tagtransactionmanager.cpp:176
 #, kde-format
@@ -2072,13 +2074,13 @@ msgstr "albums"
 #: treeviewitemplaylist.cpp:56
 #, kde-format
 msgid "You are about to change the %1 on these files."
-msgstr "Jūs grasāties mainīt „%1“ šajā datnēs."
+msgstr "Jūs grasāties mainīt „%1“ šajās datnēs."
 
 #: treeviewitemplaylist.cpp:58
 #, kde-format
 msgctxt "@title:window"
 msgid "Change Track Tags"
-msgstr "Maina celiņu birkas"
+msgstr "Mainīt celiņu birkas"
 
 #: upcomingplaylist.cpp:31
 #, kde-format
@@ -2089,7 +2091,7 @@ msgstr "Atskaņošanas rinda"
 #, kde-format
 msgctxt "the normal viewing mode"
 msgid "Default"
-msgstr "Noklusētais"
+msgstr "Noklusējuma"
 
 #: viewmode.cpp:123
 #, kde-format
@@ -2126,7 +2128,7 @@ msgstr "Apklusināt/atjaunot skaņu"
 #: volumepopupbutton.cpp:114
 #, kde-format
 msgid "%1%"
-msgstr "%1%"
+msgstr "%1 %"
 
 #: volumepopupbutton.cpp:123 volumepopupbutton.cpp:134
 #, kde-format
