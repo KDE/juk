@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: juk\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2026-10-07 11:45+0200\n"
+"PO-Revision-Date: 2026-10-07 15:30+0200\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@ijekavian\n"
@@ -1097,7 +1097,7 @@ msgstr "Аутомагично погађање података о нумери
 #: main.cpp:60
 #, kde-format
 msgid "Zack Rusin"
-msgstr "Зaк Расин"
+msgstr "Зак Расин"
 
 # well-spelled: аутомагичних
 #: main.cpp:60

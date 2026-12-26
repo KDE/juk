@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: juk\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -98,7 +98,7 @@ msgid ""
 "Note, however, that if the directory that these files are in is in your "
 "“scan on startup” list, they will be readded on startup."
 msgstr ""
-"Izņemot vienumu no kolekcijas, tas tiks izņemts arī no visiem atskaņošanas "
+"Noņemot vienumu no kolekcijas, tas tiks noņemts arī no visiem atskaņošanas "
 "sarakstiem. Vai tiešām vēlaties to darīt?\n"
 "\n"
 "Piezīme: ja datnes atrodas „skenēt, sākot darbu“ mapē, pēc nākamās "
@@ -210,7 +210,7 @@ msgstr "Pievienot mapi..."
 #: directorylistbase.ui:71 directorylistbase.ui:154
 #, kde-format
 msgid "Remove Folder"
-msgstr "Izņemt mapi"
+msgstr "Noņemt mapi"
 
 #. i18n: ectx: property (text), widget (QLabel, ExcludeInformationLabel)
 #: directorylistbase.ui:102
@@ -619,7 +619,7 @@ msgstr "Lietot &albuma nejaušu atskaņošanu"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Remove From Playlist"
-msgstr "Izņemt no atskaņošanas saraksta"
+msgstr "Noņemt no atskaņošanas saraksta"
 
 #: juk.cpp:270
 #, kde-format
@@ -766,7 +766,7 @@ msgid ""
 "Quit from the File menu to quit the application.</qt>"
 msgstr ""
 "<qt>Aizverot galveno logu, „JuK“ turpinās darbu sistēmas ikonu joslā. Lai "
-"izietu no programmas, izvēlnē „Datne“ izvēlieties „Iziet“.</qt>"
+"izietu no lietotnes, izvēlnē „Datne“ izvēlieties „Iziet“.</qt>"
 
 #: juk.cpp:514
 #, kde-format
@@ -1625,14 +1625,14 @@ msgstr "Konfigurēt „Last.fm“ sasaisti"
 #, kde-format
 msgctxt "@action:button"
 msgid "Test Login…"
-msgstr "Testēt ierakstīšanos…"
+msgstr "Testēt pierakstīšanos…"
 
 #: scrobbleconfigdlg.cpp:49
 #, kde-format
 msgid ""
 "Please enter your <a href=\"https://last.fm/\">last.fm</a> login credentials:"
 msgstr ""
-"Norādiet savu <a href=\"https://last.fm/\">last.fm</a> ierakstīšanās "
+"Norādiet savu <a href=\"https://last.fm/\">last.fm</a> pierakstīšanās "
 "informāciju:"
 
 #: scrobbleconfigdlg.cpp:53
@@ -1663,17 +1663,17 @@ msgstr "„KWallet“ nav pieejams"
 #: scrobbleconfigdlg.cpp:128
 #, kde-format
 msgid "Validating login…"
-msgstr "Pārbauda ierakstīšanos…"
+msgstr "Pārbauda pierakstīšanos…"
 
 #: scrobbleconfigdlg.cpp:138
 #, kde-format
 msgid "Login invalid."
-msgstr "Ierakstīšanās dati nav derīgi."
+msgstr "Pierakstīšanās dati nav derīgi."
 
 #: scrobbleconfigdlg.cpp:146
 #, kde-format
 msgid "Login valid."
-msgstr "Ierakstīšanās dati ir derīgi."
+msgstr "Pierakstīšanās dati ir derīgi."
 
 #: searchwidget.cpp:73
 #, kde-format
@@ -2162,7 +2162,6 @@ msgstr "Skaļums: %1 %"
 #~ msgstr "Meklēt..."
 
 #, fuzzy
-#~| msgid "Artists"
 #~ msgid "<All Artists>"
 #~ msgstr "Mākslinieki"
 
@@ -2206,17 +2205,14 @@ msgstr "Skaļums: %1 %"
 #~ msgstr "Rādīt vāku &pārvaldnieku"
 
 #, fuzzy
-#~| msgid "Searching for Images. Please Wait..."
 #~ msgid "Searching for cover. Please Wait..."
 #~ msgstr "Meklē attēlus. Lūdzu uzgaidiet..."
 
 #, fuzzy
-#~| msgid "Searching for Images. Please Wait..."
 #~ msgid "Downloading cover. Please Wait..."
 #~ msgstr "Meklē attēlus. Lūdzu uzgaidiet..."
 
 #, fuzzy
-#~| msgid "Cover Downloader"
 #~ msgid "Cover found"
 #~ msgstr "Vāku lejupielādētājs"
 
@@ -2224,7 +2220,6 @@ msgstr "Skaļums: %1 %"
 #~ msgstr "&lt;Visi mākslinieki&gt;"
 
 #, fuzzy
-#~| msgid "Porting to KDE 4 when no one else was around"
 #~ msgid "Porting to KF5 when no one else was around"
 #~ msgstr "Portēšana uz KDE4, kad neviena cita nebija"
 
@@ -2284,7 +2279,6 @@ msgstr "Skaļums: %1 %"
 #~ msgstr "Pievienot repertuāru audio vai datu CD"
 
 #, fuzzy
-#~| msgid "Loading"
 #~ msgctxt "%1 is a count of loaded music tracks"
 #~ msgid "Loading: %1"
 #~ msgstr "Ielādē"
@@ -2302,7 +2296,6 @@ msgstr "Skaļums: %1 %"
 #~ msgstr "Jauna meklēšana"
 
 #, fuzzy
-#~| msgid "%1 Format"
 #~ msgid "Form"
 #~ msgstr "%1 formāts"
 
