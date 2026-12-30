@@ -387,7 +387,7 @@ msgstr "Nom özgartiruvçi sinov oynasini körsatiş"
 #, kde-format
 msgctxt "Rename %1 file to %2"
 msgid "%1 to %2"
-msgstr "%1 dan %2 gaça"
+msgstr "%1 ni %2 ga"
 
 #: filerenamer.cpp:916
 #, kde-format
