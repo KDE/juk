@@ -23,7 +23,7 @@ msgstr ""
 "Project-Id-Version: kdemultimedia-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2026-11-26 18:59+0300\n"
+"PO-Revision-Date: 2026-12-29 20:57+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -31,7 +31,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -59,7 +59,7 @@ msgstr "Çalma listesi adı:"
 #, kde-format
 msgctxt "@title:group"
 msgid "Search Criteria"
-msgstr "Arama Kriteri"
+msgstr "Arama Ölçütleri"
 
 #: advancedsearchdialog.cpp:66
 #, kde-format
@@ -198,7 +198,7 @@ msgstr "Klasör Listesi"
 #: directorylistbase.ui:19
 #, kde-format
 msgid "Please choose the folders where you keep your music:"
-msgstr "Lütfen müziğinizi saklamak istediğiniz klasörleri seçin:"
+msgstr "Lütfen müziklerinizi sakladığınız klasörleri seçin:"
 
 #. i18n: ectx: property (toolTip), widget (QListView, directoryListView)
 #. i18n: ectx: property (toolTip), widget (QListView, excludeDirectoryListView)
@@ -231,7 +231,7 @@ msgstr "Lütfen müzik aramasında içerilmeyecek klasörleri seçin:"
 #: directorylistbase.ui:183
 #, kde-format
 msgid "Import playlists"
-msgstr "Çalma listesi içe aktar"
+msgstr "Çalma listeleri içe aktar"
 
 #: exampleoptions.cpp:65 main.cpp:38 playermanager.cpp:381 playlist.cpp:1295
 #: systemtray.cpp:502 systemtray.cpp:513
@@ -572,7 +572,7 @@ msgstr ""
 #: filerenameroptionsbase.ui:228
 #, kde-format
 msgid "Minimum number of digits:"
-msgstr "En az karakter sayısı:"
+msgstr "En az basamak sayısı:"
 
 #. i18n: ectx: property (text), widget (QLabel, m_doubleDigitExample)
 #: filerenameroptionsbase.ui:266
@@ -751,7 +751,7 @@ msgstr "&Künye Tahmincisi…"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&File Renamer…"
-msgstr "Dosya Yeniden Adlandırıcı"
+msgstr "D&osya Yeniden Adlandırıcı…"
 
 #: juk.cpp:353
 #, kde-format
@@ -870,8 +870,8 @@ msgctxt "@info:whatsthis"
 msgid ""
 "Here you can select the keys used as global shortcuts to control the player"
 msgstr ""
-"Çalıcıyı denetlemek için genel kısayollar olarak kullanılan düğmeleri "
-"buradan seçebilirsiniz."
+"Çaları denetlemek için genel kısayollar olarak kullanılan düğmeleri buradan "
+"seçebilirsiniz."
 
 #: lyricswidget.cpp:51
 #, kde-format
@@ -1116,7 +1116,7 @@ msgstr "Maks Orlovich"
 #: main.cpp:62
 #, kde-format
 msgid "Making JuK friendlier to people with terabytes of music"
-msgstr "JuK’u terabaytlarca müzikle birlikte insanlara daha dost yapmak"
+msgstr "JuK’u terabaytlarca müziği olanlar için daha kullanışlı duruma getirme"
 
 #: main.cpp:63
 #, kde-format
@@ -1368,7 +1368,7 @@ msgstr "Elle Sütun Boyutlandırma Etkin"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "View Modes"
-msgstr "Kipleri Göster"
+msgstr "Görünüm Kipleri"
 
 #: playlistbox.cpp:168
 #, kde-format
@@ -1473,7 +1473,7 @@ msgstr "Arama Çalma Listesi Oluştur"
 #, kde-format
 msgctxt "@action:button"
 msgid "Create Folder Playlist"
-msgstr "Yeni Çalma Listesi Oluştur"
+msgstr "Klasör Çalma Listesi Oluştur"
 
 #: playlistcollection.cpp:580
 #, kde-format
@@ -1501,7 +1501,7 @@ msgstr "&Boş Çalma Listesi…"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Search Playlist…"
-msgstr "Çalma Listesinde Ara"
+msgstr "&Çalma Listesi Ara…"
 
 #: playlistcollection.cpp:901
 #, kde-format
@@ -1555,13 +1555,13 @@ msgstr "Klasörleri &Yönet…"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Rename…"
-msgstr "Yeniden Adlandır"
+msgstr "&Yeniden Adlandır…"
 
 #: playlistcollection.cpp:943
 #, kde-format
 msgctxt "@action:inmenu, verb, copy the playlist"
 msgid "D&uplicate…"
-msgstr "Çoğalt"
+msgstr "Ç&oğalt…"
 
 #: playlistcollection.cpp:948
 #, kde-format
@@ -2111,7 +2111,7 @@ msgstr "Öntanımlı"
 #, kde-format
 msgctxt "compact viewing mode"
 msgid "Compact"
-msgstr "Küçük"
+msgstr "Sıkışık"
 
 #: viewmode.cpp:152
 #, kde-format
